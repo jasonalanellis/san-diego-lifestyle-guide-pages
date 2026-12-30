@@ -1,488 +1,6451 @@
 [
-  {
-    "t": "San Diego Lifestyle Guide: Neighborhoods, Food & Local Life",
-    "u": "/",
-    "d": "The best local guide for San Diego.",
-    "c": "home"
-  },
-  {
-    "t": "Annual Events &amp; Festivals in San Diego",
-    "u": "/events.html",
-    "d": "The recurring calendar of San Diego — Comic-Con, SD Pride, December Nights, the County Fair, farmers markets, and the festivals locals plan their year around.",
-    "c": "events"
-  },
-  {
-    "t": "Jason Ellis",
-    "u": "/authors/jason-ellis.html",
-    "d": "Jason Ellis is the Founder & Editor-in-Chief of San Diego Lifestyle Guide. Jason Ellis is a long-time San Diego resident, the founder of San Diego Lifestyle Guide, and a working operator in the l",
-    "c": "article"
-  },
-  {
-    "t": "Best Beaches in San Diego: A Local's Guide",
-    "u": "/best-beaches-san-diego.html",
-    "d": "La Jolla Cove leopard sharks, Coronado",
-    "c": "article"
-  },
-  {
-    "t": "Best Deep Cleaning Services in La Jolla, CA (2025)",
-    "u": "/best-deep-cleaning-la-jolla-ca.html",
-    "d": "La Jolla",
-    "c": "article"
-  },
-  {
-    "t": "Best Family Activities in San Diego (2025)",
-    "u": "/best-family-activities-san-diego.html",
-    "d": "San Diego is one of the country",
-    "c": "article"
-  },
-  {
-    "t": "Best House Cleaning Services in San Diego (2025)",
-    "u": "/best-house-cleaning-san-diego.html",
-    "d": "San Diego",
-    "c": "article"
-  },
-  {
-    "t": "Best Move-Out Cleaning Services in San Diego (2025)",
-    "u": "/best-move-out-cleaning-san-diego.html",
-    "d": "Moving out of your San Diego rental? A professional move-out cleaning can help you recover your security deposit and make a smooth transition to your next",
-    "c": "article"
-  },
-  {
-    "t": "Best Neighborhoods in San Diego (2025)",
-    "u": "/best-neighborhoods-san-diego.html",
-    "d": "San Diego is less a single city than a collection of distinct neighborhoods — each with its own character, dining scene, and sense of place. Whether you",
-    "c": "article"
-  },
-  {
-    "t": "Best Post-Construction Cleaning Services in San Diego (2025)",
-    "u": "/best-post-construction-cleaning-san-diego.html",
-    "d": "Renovation complete? New build finished? Post-construction cleaning requires specialized skills and equipment to make your space truly move-in ready. Here",
-    "c": "article"
-  },
-  {
-    "t": "Best Restaurants in San Diego (2026)",
-    "u": "/best-restaurants-san-diego.html",
-    "d": "Best restaurants in San Diego for 2026 — from Juniper & Ivy in Little Italy to Addison in Del Mar. Upscale dining, beloved tacos, and everything between.",
-    "c": "article"
-  },
-  {
-    "t": "Free and Low-Cost Things to Do in San Diego (2026)",
-    "u": "/free-and-low-cost-things-to-do-san-diego.html",
-    "d": "San Diego",
-    "c": "article"
-  },
-  {
-    "t": "Best Coffee Shops in San Diego: A Neighborhood-by-Neighborhood Guide",
-    "u": "/coffee-san-diego.html",
-    "d": "Discover San Diego",
-    "c": "article"
-  },
-  {
-    "t": "Dog Friendly Things to Do in San Diego (2026)",
-    "u": "/dog-friendly-things-to-do-san-diego.html",
-    "d": "San Diego may be the most dog-friendly large city in the country — off-leash beaches, dog-welcoming brewery patios, trail systems that cover every terrain,",
-    "c": "article"
-  },
-  {
-    "t": "Best Farmers Markets in San Diego: Weekly Guide to Fresh Local Produce",
-    "u": "/farmers-markets-san-diego.html",
-    "d": "Find the best farmers markets in San Diego — from the legendary Little Italy Mercato on Saturdays to Hillcrest, Leucadia, Pacific Beach, and Ocean Beach markets every week.",
-    "c": "article"
-  },
-  {
-    "t": "A Complete Guide to Home Maintenance San Diego Tips for Savvy Homeowners",
-    "u": "/home-maintenance-san-diego-tips.html",
-    "d": "A Complete Guide to Home Maintenance San Diego Tips for Savvy Homeowners — San Diego Lifestyle Guide, San Diego. Local Lifestyle Resource with ★ rating.",
-    "c": "article"
-  },
-  {
-    "t": "San Diego Guides",
-    "u": "/guides/",
-    "d": "Category guides for San Diego, edited by San Diego Lifestyle Guide — food &amp; drink, things to do, and more.",
-    "c": "guide"
-  },
-  {
-    "t": "San Diego Food &amp; Drink Guide",
-    "u": "/guides/food-and-drink.html",
-    "d": "The San Diego Food &amp; Drink Guide — best restaurants, coffee shops, and farmers markets, curated by San Diego Lifestyle Guide editors.",
-    "c": "guide"
-  },
-  {
-    "t": "Things to Do in San Diego",
-    "u": "/guides/things-to-do.html",
-    "d": "The definitive guide to things to do in San Diego — beaches, hiking, nightlife, family activities, day trips, and hidden gems, curated by local editors.",
-    "c": "guide"
-  },
-  {
-    "t": "San Diego Neighborhoods",
-    "u": "/neighborhood/",
-    "d": "Neighborhood guides for San Diego, edited by San Diego Lifestyle Guide.",
-    "c": "neighborhood"
-  },
-  {
-    "t": "Balboa Park Guide",
-    "u": "/neighborhood/balboa-park.html",
-    "d": "Balboa Park is a 1,200-acre cultural campus in the middle of the city — 17 museums, the San Diego Zoo, the Spreckels Organ Pavilion, Japanese Friendship Ga",
-    "c": "neighborhood"
-  },
-  {
-    "t": "Coronado Guide",
-    "u": "/neighborhood/coronado.html",
-    "d": "Coronado is the island-ish peninsula across the bay — wide golden-sand beaches, the historic Hotel del Coronado, the Silver Strand, and one of the best dog",
-    "c": "neighborhood"
-  },
-  {
-    "t": "Gaslamp Quarter Guide",
-    "u": "/neighborhood/gaslamp-quarter.html",
-    "d": "The Gaslamp is downtown San Diego",
-    "c": "neighborhood"
-  },
-  {
-    "t": "Hillcrest Guide",
-    "u": "/neighborhood/hillcrest.html",
-    "d": "Hillcrest is San Diego",
-    "c": "neighborhood"
-  },
-  {
-    "t": "La Jolla Guide",
-    "u": "/neighborhood/la-jolla.html",
-    "d": "La Jolla is the coastal village north of San Diego — sea cave kayaking, the Cove",
-    "c": "neighborhood"
-  },
-  {
-    "t": "Little Italy Guide",
-    "u": "/neighborhood/little-italy.html",
-    "d": "Little Italy is San Diego",
-    "c": "neighborhood"
-  },
-  {
-    "t": "Mission Bay Guide",
-    "u": "/neighborhood/mission-bay.html",
-    "d": "Mission Bay Park is 4,200 acres of water, beaches, and parkland built for recreation — calm bay-side beaches for swimming, the bike paths around the bay, F",
-    "c": "neighborhood"
-  },
-  {
-    "t": "North Park Guide",
-    "u": "/neighborhood/north-park.html",
-    "d": "North Park is San Diego",
-    "c": "neighborhood"
-  },
-  {
-    "t": "Ocean Beach Guide",
-    "u": "/neighborhood/ocean-beach.html",
-    "d": "Ocean Beach (OB) is San Diego",
-    "c": "neighborhood"
-  },
-  {
-    "t": "Best Outdoor Activities in San Diego (2026)",
-    "u": "/outdoor-activities-san-diego.html",
-    "d": "The best outdoor activities in San Diego — Torrey Pines hiking, Balboa Park, Mission Bay kayaking, Sunset Cliffs, La Jolla Cove snorkeling, and more. Locals know.",
-    "c": "article"
-  },
-  {
-    "t": "A Complete Guide to San Diego Airbnb Hosting Tips",
-    "u": "/san-diego-airbnb-hosting-tips.html",
-    "d": "A Complete Guide to San Diego Airbnb Hosting Tips — San Diego Lifestyle Guide, San Diego. Local Lifestyle Resource with ★ rating.",
-    "c": "article"
-  },
-  {
-    "t": "San Diego Arts & Culture Guide: Museums, Theater, Music & More",
-    "u": "/san-diego-arts-culture.html",
-    "d": "Explore San Diego",
-    "c": "article"
-  },
-  {
-    "t": "Best Day Trips from San Diego: Beaches, Mountains, Desert & More",
-    "u": "/san-diego-day-trips.html",
-    "d": "Explore the best day trips from San Diego — from Temecula wine country and Julian apple pie to Anza-Borrego wildflowers, Palm Springs, Tijuana, and Joshua Tree.",
-    "c": "article"
-  },
-  {
-    "t": "San Diego Family Guide: Best Attractions for Kids & Families",
-    "u": "/san-diego-family-guide.html",
-    "d": "Your complete family guide to San Diego — from the world-famous San Diego Zoo and Balboa Park to LegoLand, SeaWorld, and Coronado Beach. Plan the perfect family vacation.",
-    "c": "article"
-  },
-  {
-    "t": "Mastering Your First Home Purchase: San Diego First Time Home Buyer Tips for Savvy Buyers",
-    "u": "/san-diego-first-time-home-buyer-tips.html",
-    "d": "Mastering Your First Home Purchase: San Diego First Time Home Buyer Tips for Savvy Buyers — San Diego Lifestyle Guide, San Diego. Local Lifestyle Resource",
-    "c": "article"
-  },
-  {
-    "t": "San Diego's Best Kept Secrets (That Locals Actually Love)",
-    "u": "/san-diego-hidden-gems.html",
-    "d": "Skip the tourist traps. These underrated San Diego spots are where locals actually go — from Sunset Cliffs to Chicano Park.",
-    "c": "article"
-  },
-  {
-    "t": "Best Hiking in San Diego | Trails for Every Level",
-    "u": "/san-diego-hiking-guide.html",
-    "d": "The best hiking trails in San Diego — Torrey Pines, Los Peñasquitos Canyon, Cowles Mountain, the Coast to Crest Trail, Iron Mountain, and Potato Chip Rock. All skill levels.",
-    "c": "article"
-  },
-  {
-    "t": "San diego home tips: A complete guide to mastering coastal maintenance.",
-    "u": "/san-diego-home-tips.html",
-    "d": "San diego home tips: A complete guide to mastering coastal maintenance. — San Diego Lifestyle Guide, San Diego. Local Lifestyle Resource with ★ rating.",
-    "c": "article"
-  },
-  {
-    "t": "Things to Do at Night in San Diego (2026)",
-    "u": "/things-to-do-at-night-san-diego.html",
-    "d": "After-hours San Diego — rooftop bars, late-night bites, beach bonfires, downtown shows, and the quieter night-side of a city that earns its reputation afte",
-    "c": "article"
-  },
-  {
-    "t": "Things to Do in Little Italy San Diego (2026)",
-    "u": "/things-to-do-in-little-italy-san-diego.html",
-    "d": "A neighborhood guide — Saturday Mercato, the bocce court, India Street dining, espresso bars, gallery hops, and why locals keep ending up here on date nigh",
-    "c": "article"
-  },
-  {
-    "t": "The Best Things to Do in La Jolla",
-    "u": "/things-to-do-la-jolla.html",
-    "d": "A local",
-    "c": "article"
-  },
-  {
-    "t": "San Diego Venues",
-    "u": "/venues/",
-    "d": "Every venue we cover in San Diego, organized by neighborhood.",
-    "c": "venue"
-  },
-  {
-    "t": "Balboa Park",
-    "u": "/venues/balboa-park.html",
-    "d": "The San Diego Zoo in Balboa Park remains one of the finest zoos on earth, and that distinction is hard-earned: 100 acres of naturalistic habitats, over 12,",
-    "c": "venue"
-  },
-  {
-    "t": "Belmont Park",
-    "u": "/venues/belmont-park.html",
-    "d": "Quick AnswerThe best things to do at night in San Diego start at the Gaslamp Quarter&#x27;s rooftop bars and Sunset Cliffs golden hour, then spread outward from",
-    "c": "venue"
-  },
-  {
-    "t": "Birch Aquarium at Scripps",
-    "u": "/venues/birch-aquarium-at-scripps.html",
-    "d": "Birch Aquarium at Scripps is a museum in La Jolla. Editorial coverage of this spot is in our weekly guide.",
-    "c": "venue"
-  },
-  {
-    "t": "Children&#x27;s Pool",
-    "u": "/venues/childrens-pool.html",
-    "d": "The surrounding area — the village of La Jolla, the seal colony at Children&#x27;s Pool, the cliffside paths — makes the whole trip worth building a full day ar",
-    "c": "venue"
-  },
-  {
-    "t": "Coronado Beach",
-    "u": "/venues/coronado-beach.html",
-    "d": "Coronado Beach consistently ranks among the best beaches in the country, and it earns the distinction. The beach is wide, the sand is soft, and the gentle",
-    "c": "venue"
-  },
-  {
-    "t": "Coronado Bridge",
-    "u": "/venues/coronado-bridge.html",
-    "d": "Coronado is accessible via the Coronado Bridge (the bridge itself is worth seeing) or a short ferry ride from the Broadway Pier in downtown San Diego. The",
-    "c": "venue"
-  },
-  {
-    "t": "Cowles Mountain",
-    "u": "/venues/cowles-mountain.html",
-    "d": "Mission Trails Regional Park is one of the largest urban parks in the country — 7,200 acres of canyon, chaparral, and riparian woodland in the hills east o",
-    "c": "venue"
-  },
-  {
-    "t": "Fiesta Island",
-    "u": "/venues/fiesta-island.html",
-    "d": "Aquatic rental shops throughout Mission Bay provide kayaks, paddleboards, and electric boats. Fiesta Island is popular for dogs, kite flying, and open-fiel",
-    "c": "venue"
-  },
-  {
-    "t": "Fleet Science Center",
-    "u": "/venues/fleet-science-center.html",
-    "d": "Balboa Park is where the zoo lives, but it&#x27;s also a 1,200-acre cultural campus with 17 museums, performing arts venues, gardens, and open lawns — and many",
-    "c": "venue"
-  },
-  {
-    "t": "Gaslamp Quarter",
-    "u": "/venues/gaslamp-quarter.html",
-    "d": "The Gaslamp Quarter&#x27;s Victorian commercial architecture is one of San Diego&#x27;s genuine historical assets, and walking the district requires no admission. Th",
-    "c": "venue"
-  },
-  {
-    "t": "Hillcrest",
-    "u": "/venues/hillcrest.html",
-    "d": "Service Area: San Diego County including La Jolla, Del Mar, Carlsbad, Encinitas, Pacific Beach, Mission Bay, Hillcrest, North Park, Chula Vista, and surrou",
-    "c": "venue"
-  },
-  {
-    "t": "Horton Grand Hotel",
-    "u": "/venues/horton-grand-hotel.html",
-    "d": "The Gaslamp&#x27;s architecture is best appreciated from the street: the Romanesque cornices, the ornate cast-iron facades, the Victorian commercial storefronts",
-    "c": "venue"
-  },
-  {
-    "t": "Hotel del Coronado",
-    "u": "/venues/hotel-del-coronado.html",
-    "d": "The sand at Coronado is famously golden — literally, due to trace amounts of mica in the sand that give it a shimmer you don&#x27;t see at other beaches. Backed",
-    "c": "venue"
-  },
-  {
-    "t": "Japanese Friendship Garden",
-    "u": "/venues/japanese-friendship-garden.html",
-    "d": "On Tuesdays, residents get free admission to rotating institutions through the Balboa Park Free Tuesday program. Even on a paid admission day, the park&#x27;s o",
-    "c": "venue"
-  },
-  {
-    "t": "La Jolla Cove",
-    "u": "/venues/la-jolla-cove.html",
-    "d": "La Jolla Cove is not a secret, but it&#x27;s on this list because it&#x27;s genuinely one of the most remarkable beach experiences in the country and deserves its re",
-    "c": "venue"
-  },
-  {
-    "t": "La Jolla",
-    "u": "/venues/la-jolla.html",
-    "d": "La Jolla Cove is not a secret, but it&#x27;s on this list because it&#x27;s genuinely one of the most remarkable beach experiences in the country and deserves its re",
-    "c": "venue"
-  },
-  {
-    "t": "Legoland California",
-    "u": "/venues/legoland-california.html",
-    "d": "Legoland California is a tourist attraction in Carlsbad. Editorial coverage of this spot is in our weekly guide.",
-    "c": "venue"
-  },
-  {
-    "t": "Little Italy",
-    "u": "/venues/little-italy.html",
-    "d": "San Diego has an embarrassment of riches when it comes to family activities. The combination of near-perfect weather, iconic wildlife institutions, and bea",
-    "c": "venue"
-  },
-  {
-    "t": "Los Peñasquitos Canyon Preserve",
-    "u": "/venues/los-peñasquitos-canyon-preserve.html",
-    "d": "Los Peñasquitos Canyon Preserve in Carmel Valley is a 4,000-acre urban wilderness with a creek-side trail system that feels significantly more remote than",
-    "c": "venue"
-  },
-  {
-    "t": "Maritime Museum of San Diego",
-    "u": "/venues/maritime-museum-of-san-diego.html",
-    "d": "The local museum calendar has more free or discounted days than most residents realize — Birch Aquarium at Scripps runs free admission for kids under 3, an",
-    "c": "venue"
-  },
-  {
-    "t": "Mission Bay Aquatic Center",
-    "u": "/venues/mission-bay-aquatic-center.html",
-    "d": "The park becomes the site of various free outdoor events through the year — check the city&#x27;s parks calendar for concerts, cultural festivals, and community",
-    "c": "venue"
-  },
-  {
-    "t": "Mission Bay Park",
-    "u": "/venues/mission-bay-park.html",
-    "d": "Mission Bay Park is one of the best municipal outdoor spaces in the country: 4,200 acres of water, parks, and beaches specifically designed for recreation.",
-    "c": "venue"
-  },
-  {
-    "t": "Mission Hills",
-    "u": "/venues/mission-hills.html",
-    "d": "San Diego has an embarrassment of riches when it comes to family activities. The combination of near-perfect weather, iconic wildlife institutions, and bea",
-    "c": "venue"
-  },
-  {
-    "t": "Mission Trails Regional Park",
-    "u": "/venues/mission-trails-regional-park.html",
-    "d": "Mission Trails Regional Park is one of the largest urban parks in the country — 7,200 acres of canyon, chaparral, and riparian woodland in the hills east o",
-    "c": "venue"
-  },
-  {
-    "t": "North Park",
-    "u": "/venues/north-park.html",
-    "d": "Whether you&#x27;re in a Craftsman bungalow in North Park, a modern home in Carmel Valley, or a coastal property in La Jolla, you need a cleaning service that u",
-    "c": "venue"
-  },
-  {
-    "t": "Pacific Beach",
-    "u": "/venues/pacific-beach.html",
-    "d": "Pacific Beach — PB to anyone who lives here — operates at a different frequency than the rest of San Diego&#x27;s coastline. The 3-mile boardwalk that runs from",
-    "c": "venue"
-  },
-  {
-    "t": "Pizza Port",
-    "u": "/venues/pizza-port.html",
-    "d": "Societe Brewing in Miramar has a beautiful indoor-outdoor tasting room where dogs are genuinely part of the vibe. Pizza Port in Ocean Beach has a front pat",
-    "c": "venue"
-  },
-  {
-    "t": "San Diego Central Library",
-    "u": "/venues/san-diego-central-library.html",
-    "d": "San Diego Central Library is a place in Downtown. Editorial coverage of this spot is in our weekly guide.",
-    "c": "venue"
-  },
-  {
-    "t": "San Diego Natural History Museum",
-    "u": "/venues/san-diego-natural-history-museum.html",
-    "d": "San Diego Natural History Museum is a museum in Balboa Park. Editorial coverage of this spot is in our weekly guide.",
-    "c": "venue"
-  },
-  {
-    "t": "San Diego Safari Park",
-    "u": "/venues/san-diego-safari-park.html",
-    "d": "San Diego Safari Park is a zoo in Escondido. Editorial coverage of this spot is in our weekly guide.",
-    "c": "venue"
-  },
-  {
-    "t": "San Diego Zoo",
-    "u": "/venues/san-diego-zoo.html",
-    "d": "The San Diego Zoo in Balboa Park remains one of the finest zoos on earth, and that distinction is hard-earned: 100 acres of naturalistic habitats, over 12,",
-    "c": "venue"
-  },
-  {
-    "t": "Scripps Institution of Oceanography",
-    "u": "/venues/scripps-institution-of-oceanography.html",
-    "d": "The aquarium is connected to the Scripps Institution of Oceanography and has an educational depth that better-marketed competitors lack. Admission is reaso",
-    "c": "venue"
-  },
-  {
-    "t": "Spreckels Organ Pavilion",
-    "u": "/venues/spreckels-organ-pavilion.html",
-    "d": "The Spreckels Organ Pavilion in Balboa Park hosts free public concerts every Sunday afternoon from 2-3pm year-round, making it one of the most consistent f",
-    "c": "venue"
-  },
-  {
-    "t": "Sunset Cliffs Natural Park",
-    "u": "/venues/sunset-cliffs-natural-park.html",
-    "d": "Sunset Cliffs Natural Park in Ocean Beach is a 68-acre coastal park where the land drops vertically to the Pacific — no entry fee, no facilities, just one",
-    "c": "venue"
-  },
-  {
-    "t": "Torrey Pines Gliderport",
-    "u": "/venues/torrey-pines-gliderport.html",
-    "d": "Black&#x27;s Beach is the clothing-optional beach tucked below the Torrey Pines Gliderport cliffs, accessible via a steep trail that keeps the casual visitor ou",
-    "c": "venue"
-  },
-  {
-    "t": "Torrey Pines State Natural Reserve",
-    "u": "/venues/torrey-pines-state-natural-reserve.html",
-    "d": "Torrey Pines State Natural Reserve sits above one of San Diego&#x27;s most beautiful stretches of coastline, and the beach below the cliffs — accessed via trail",
-    "c": "venue"
-  },
-  {
-    "t": "USS Midway Museum",
-    "u": "/venues/uss-midway-museum.html",
-    "d": "USS Midway Museum is a museum in Downtown. Editorial coverage of this spot is in our weekly guide.",
-    "c": "venue"
-  },
-  {
-    "t": "Waterfront Park",
-    "u": "/venues/waterfront-park.html",
-    "d": "The dining scene is excellent and diverse. The historical Italian-American character is still present in a handful of old-school restaurants, but it shares",
-    "c": "venue"
-  },
-  {
-    "t": "William Heath Davis House",
-    "u": "/venues/william-heath-davis-house.html",
-    "d": "The Gaslamp Quarter&#x27;s Victorian commercial architecture is one of San Diego&#x27;s genuine historical assets, and walking the district requires no admission. Th",
-    "c": "venue"
-  }
+ {
+  "t": "San Diego Lifestyle Guide: Neighborhoods, Food & Local Life",
+  "u": "/",
+  "d": "The best local guide for San Diego.",
+  "c": "home"
+ },
+ {
+  "t": "Mission Trails or six blocks of breakfast?",
+  "u": "/weekend-2027-01-02.html",
+  "d": "Two Saturday mornings to choose from, plus a free Sunday concert in Balboa Park. Mission Trails Little Italy Balboa Park",
+  "c": "events"
+ },
+ {
+  "t": "Annual Events &amp; Festivals in San Diego",
+  "u": "/events.html",
+  "d": "The recurring calendar of San Diego — Comic-Con, SD Pride, December Nights, the County Fair, farmers markets, and the festivals locals plan their year around.",
+  "c": "events"
+ },
+ {
+  "t": "Jason Ellis",
+  "u": "/authors/jason-ellis.html",
+  "d": "Jason Ellis is the Founder & Editor-in-Chief of San Diego Lifestyle Guide. Jason Ellis is a long-time San Diego resident, the founder of San Diego Lifestyle Guide, and a working operator in the l",
+  "c": "article"
+ },
+ {
+  "t": "Best Beaches in San Diego: A Local's Guide",
+  "u": "/best-beaches-san-diego.html",
+  "d": "La Jolla Cove leopard sharks, Coronado",
+  "c": "article"
+ },
+ {
+  "t": "Best Deep Cleaning Services in La Jolla, CA (2025)",
+  "u": "/best-deep-cleaning-la-jolla-ca.html",
+  "d": "La Jolla",
+  "c": "article"
+ },
+ {
+  "t": "Best Family Activities in San Diego (2025)",
+  "u": "/best-family-activities-san-diego.html",
+  "d": "San Diego is one of the country",
+  "c": "article"
+ },
+ {
+  "t": "Best House Cleaning Services in San Diego (2025)",
+  "u": "/best-house-cleaning-san-diego.html",
+  "d": "San Diego",
+  "c": "article"
+ },
+ {
+  "t": "Best Move-Out Cleaning Services in San Diego (2025)",
+  "u": "/best-move-out-cleaning-san-diego.html",
+  "d": "Moving out of your San Diego rental? A professional move-out cleaning can help you recover your security deposit and make a smooth transition to your next",
+  "c": "article"
+ },
+ {
+  "t": "Best Neighborhoods in San Diego (2025)",
+  "u": "/best-neighborhoods-san-diego.html",
+  "d": "San Diego is less a single city than a collection of distinct neighborhoods — each with its own character, dining scene, and sense of place. Whether you",
+  "c": "article"
+ },
+ {
+  "t": "Best Post-Construction Cleaning Services in San Diego (2025)",
+  "u": "/best-post-construction-cleaning-san-diego.html",
+  "d": "Renovation complete? New build finished? Post-construction cleaning requires specialized skills and equipment to make your space truly move-in ready. Here",
+  "c": "article"
+ },
+ {
+  "t": "Best Restaurants in San Diego (2026)",
+  "u": "/best-restaurants-san-diego.html",
+  "d": "Best restaurants in San Diego for 2026 — from Juniper & Ivy in Little Italy to Addison in Del Mar. Upscale dining, beloved tacos, and everything between.",
+  "c": "article"
+ },
+ {
+  "t": "Free and Low-Cost Things to Do in San Diego (2026)",
+  "u": "/free-and-low-cost-things-to-do-san-diego.html",
+  "d": "San Diego",
+  "c": "article"
+ },
+ {
+  "t": "Best Coffee Shops in San Diego: A Neighborhood-by-Neighborhood Guide",
+  "u": "/coffee-san-diego.html",
+  "d": "Discover San Diego",
+  "c": "article"
+ },
+ {
+  "t": "Dog Friendly Things to Do in San Diego (2026)",
+  "u": "/dog-friendly-things-to-do-san-diego.html",
+  "d": "San Diego may be the most dog-friendly large city in the country — off-leash beaches, dog-welcoming brewery patios, trail systems that cover every terrain,",
+  "c": "article"
+ },
+ {
+  "t": "Best Farmers Markets in San Diego: Weekly Guide to Fresh Local Produce",
+  "u": "/farmers-markets-san-diego.html",
+  "d": "Find the best farmers markets in San Diego — from the legendary Little Italy Mercato on Saturdays to Hillcrest, Leucadia, Pacific Beach, and Ocean Beach markets every week.",
+  "c": "article"
+ },
+ {
+  "t": "A Complete Guide to Home Maintenance San Diego Tips for Savvy Homeowners",
+  "u": "/home-maintenance-san-diego-tips.html",
+  "d": "A Complete Guide to Home Maintenance San Diego Tips for Savvy Homeowners — San Diego Lifestyle Guide, San Diego. Local Lifestyle Resource with ★ rating.",
+  "c": "article"
+ },
+ {
+  "t": "San Diego Guides",
+  "u": "/guides/",
+  "d": "Category guides for San Diego, edited by San Diego Lifestyle Guide — food &amp; drink, things to do, and more.",
+  "c": "guide"
+ },
+ {
+  "t": "San Diego Food &amp; Drink Guide",
+  "u": "/guides/food-and-drink.html",
+  "d": "The San Diego Food &amp; Drink Guide — best restaurants, coffee shops, and farmers markets, curated by San Diego Lifestyle Guide editors.",
+  "c": "guide"
+ },
+ {
+  "t": "Things to Do in San Diego",
+  "u": "/guides/things-to-do.html",
+  "d": "The definitive guide to things to do in San Diego — beaches, hiking, nightlife, family activities, day trips, and hidden gems, curated by local editors.",
+  "c": "guide"
+ },
+ {
+  "t": "San Diego Neighborhoods",
+  "u": "/neighborhood/",
+  "d": "Neighborhood guides for San Diego, edited by San Diego Lifestyle Guide.",
+  "c": "neighborhood"
+ },
+ {
+  "t": "Balboa Park Guide",
+  "u": "/neighborhood/balboa-park.html",
+  "d": "Balboa Park is a 1,200-acre cultural campus in the middle of the city — 17 museums, the San Diego Zoo, the Spreckels Organ Pavilion, Japanese Friendship Ga",
+  "c": "neighborhood"
+ },
+ {
+  "t": "Coronado Guide",
+  "u": "/neighborhood/coronado.html",
+  "d": "Coronado is the island-ish peninsula across the bay — wide golden-sand beaches, the historic Hotel del Coronado, the Silver Strand, and one of the best dog",
+  "c": "neighborhood"
+ },
+ {
+  "t": "Gaslamp Quarter Guide",
+  "u": "/neighborhood/gaslamp-quarter.html",
+  "d": "The Gaslamp is downtown San Diego",
+  "c": "neighborhood"
+ },
+ {
+  "t": "Hillcrest Guide",
+  "u": "/neighborhood/hillcrest.html",
+  "d": "Hillcrest is San Diego",
+  "c": "neighborhood"
+ },
+ {
+  "t": "La Jolla Guide",
+  "u": "/neighborhood/la-jolla.html",
+  "d": "La Jolla is the coastal village north of San Diego — sea cave kayaking, the Cove",
+  "c": "neighborhood"
+ },
+ {
+  "t": "Little Italy Guide",
+  "u": "/neighborhood/little-italy.html",
+  "d": "Little Italy is San Diego",
+  "c": "neighborhood"
+ },
+ {
+  "t": "Mission Bay Guide",
+  "u": "/neighborhood/mission-bay.html",
+  "d": "Mission Bay Park is 4,200 acres of water, beaches, and parkland built for recreation — calm bay-side beaches for swimming, the bike paths around the bay, F",
+  "c": "neighborhood"
+ },
+ {
+  "t": "North Park Guide",
+  "u": "/neighborhood/north-park.html",
+  "d": "North Park is San Diego",
+  "c": "neighborhood"
+ },
+ {
+  "t": "Ocean Beach Guide",
+  "u": "/neighborhood/ocean-beach.html",
+  "d": "Ocean Beach (OB) is San Diego",
+  "c": "neighborhood"
+ },
+ {
+  "t": "Best Outdoor Activities in San Diego (2026)",
+  "u": "/outdoor-activities-san-diego.html",
+  "d": "The best outdoor activities in San Diego — Torrey Pines hiking, Balboa Park, Mission Bay kayaking, Sunset Cliffs, La Jolla Cove snorkeling, and more. Locals know.",
+  "c": "article"
+ },
+ {
+  "t": "A Complete Guide to San Diego Airbnb Hosting Tips",
+  "u": "/san-diego-airbnb-hosting-tips.html",
+  "d": "A Complete Guide to San Diego Airbnb Hosting Tips — San Diego Lifestyle Guide, San Diego. Local Lifestyle Resource with ★ rating.",
+  "c": "article"
+ },
+ {
+  "t": "San Diego Arts & Culture Guide: Museums, Theater, Music & More",
+  "u": "/san-diego-arts-culture.html",
+  "d": "Explore San Diego",
+  "c": "article"
+ },
+ {
+  "t": "Best Day Trips from San Diego: Beaches, Mountains, Desert & More",
+  "u": "/san-diego-day-trips.html",
+  "d": "Explore the best day trips from San Diego — from Temecula wine country and Julian apple pie to Anza-Borrego wildflowers, Palm Springs, Tijuana, and Joshua Tree.",
+  "c": "article"
+ },
+ {
+  "t": "San Diego Family Guide: Best Attractions for Kids & Families",
+  "u": "/san-diego-family-guide.html",
+  "d": "Your complete family guide to San Diego — from the world-famous San Diego Zoo and Balboa Park to LegoLand, SeaWorld, and Coronado Beach. Plan the perfect family vacation.",
+  "c": "article"
+ },
+ {
+  "t": "Mastering Your First Home Purchase: San Diego First Time Home Buyer Tips for Savvy Buyers",
+  "u": "/san-diego-first-time-home-buyer-tips.html",
+  "d": "Mastering Your First Home Purchase: San Diego First Time Home Buyer Tips for Savvy Buyers — San Diego Lifestyle Guide, San Diego. Local Lifestyle Resource",
+  "c": "article"
+ },
+ {
+  "t": "San Diego's Best Kept Secrets (That Locals Actually Love)",
+  "u": "/san-diego-hidden-gems.html",
+  "d": "Skip the tourist traps. These underrated San Diego spots are where locals actually go — from Sunset Cliffs to Chicano Park.",
+  "c": "article"
+ },
+ {
+  "t": "Best Hiking in San Diego | Trails for Every Level",
+  "u": "/san-diego-hiking-guide.html",
+  "d": "The best hiking trails in San Diego — Torrey Pines, Los Peñasquitos Canyon, Cowles Mountain, the Coast to Crest Trail, Iron Mountain, and Potato Chip Rock. All skill levels.",
+  "c": "article"
+ },
+ {
+  "t": "San diego home tips: A complete guide to mastering coastal maintenance.",
+  "u": "/san-diego-home-tips.html",
+  "d": "San diego home tips: A complete guide to mastering coastal maintenance. — San Diego Lifestyle Guide, San Diego. Local Lifestyle Resource with ★ rating.",
+  "c": "article"
+ },
+ {
+  "t": "Things to Do at Night in San Diego (2026)",
+  "u": "/things-to-do-at-night-san-diego.html",
+  "d": "After-hours San Diego — rooftop bars, late-night bites, beach bonfires, downtown shows, and the quieter night-side of a city that earns its reputation afte",
+  "c": "article"
+ },
+ {
+  "t": "Things to Do in Little Italy San Diego (2026)",
+  "u": "/things-to-do-in-little-italy-san-diego.html",
+  "d": "A neighborhood guide — Saturday Mercato, the bocce court, India Street dining, espresso bars, gallery hops, and why locals keep ending up here on date nigh",
+  "c": "article"
+ },
+ {
+  "t": "The Best Things to Do in La Jolla",
+  "u": "/things-to-do-la-jolla.html",
+  "d": "A local",
+  "c": "article"
+ },
+ {
+  "t": "San Diego Venues",
+  "u": "/venues/",
+  "d": "Every venue we cover in San Diego, organized by neighborhood.",
+  "c": "venue"
+ },
+ {
+  "t": "Balboa Park",
+  "u": "/venues/balboa-park.html",
+  "d": "The San Diego Zoo in Balboa Park remains one of the finest zoos on earth, and that distinction is hard-earned: 100 acres of naturalistic habitats, over 12,",
+  "c": "venue"
+ },
+ {
+  "t": "Belmont Park",
+  "u": "/venues/belmont-park.html",
+  "d": "Quick AnswerThe best things to do at night in San Diego start at the Gaslamp Quarter&#x27;s rooftop bars and Sunset Cliffs golden hour, then spread outward from",
+  "c": "venue"
+ },
+ {
+  "t": "Birch Aquarium at Scripps",
+  "u": "/venues/birch-aquarium-at-scripps.html",
+  "d": "Birch Aquarium at Scripps is a museum in La Jolla. Editorial coverage of this spot is in our weekly guide.",
+  "c": "venue"
+ },
+ {
+  "t": "Children&#x27;s Pool",
+  "u": "/venues/childrens-pool.html",
+  "d": "The surrounding area — the village of La Jolla, the seal colony at Children&#x27;s Pool, the cliffside paths — makes the whole trip worth building a full day ar",
+  "c": "venue"
+ },
+ {
+  "t": "Coronado Beach",
+  "u": "/venues/coronado-beach.html",
+  "d": "Coronado Beach consistently ranks among the best beaches in the country, and it earns the distinction. The beach is wide, the sand is soft, and the gentle",
+  "c": "venue"
+ },
+ {
+  "t": "Coronado Bridge",
+  "u": "/venues/coronado-bridge.html",
+  "d": "Coronado is accessible via the Coronado Bridge (the bridge itself is worth seeing) or a short ferry ride from the Broadway Pier in downtown San Diego. The",
+  "c": "venue"
+ },
+ {
+  "t": "Cowles Mountain",
+  "u": "/venues/cowles-mountain.html",
+  "d": "Mission Trails Regional Park is one of the largest urban parks in the country — 7,200 acres of canyon, chaparral, and riparian woodland in the hills east o",
+  "c": "venue"
+ },
+ {
+  "t": "Fiesta Island",
+  "u": "/venues/fiesta-island.html",
+  "d": "Aquatic rental shops throughout Mission Bay provide kayaks, paddleboards, and electric boats. Fiesta Island is popular for dogs, kite flying, and open-fiel",
+  "c": "venue"
+ },
+ {
+  "t": "Fleet Science Center",
+  "u": "/venues/fleet-science-center.html",
+  "d": "Balboa Park is where the zoo lives, but it&#x27;s also a 1,200-acre cultural campus with 17 museums, performing arts venues, gardens, and open lawns — and many",
+  "c": "venue"
+ },
+ {
+  "t": "Gaslamp Quarter",
+  "u": "/venues/gaslamp-quarter.html",
+  "d": "The Gaslamp Quarter&#x27;s Victorian commercial architecture is one of San Diego&#x27;s genuine historical assets, and walking the district requires no admission. Th",
+  "c": "venue"
+ },
+ {
+  "t": "Hillcrest",
+  "u": "/venues/hillcrest.html",
+  "d": "Service Area: San Diego County including La Jolla, Del Mar, Carlsbad, Encinitas, Pacific Beach, Mission Bay, Hillcrest, North Park, Chula Vista, and surrou",
+  "c": "venue"
+ },
+ {
+  "t": "Horton Grand Hotel",
+  "u": "/venues/horton-grand-hotel.html",
+  "d": "The Gaslamp&#x27;s architecture is best appreciated from the street: the Romanesque cornices, the ornate cast-iron facades, the Victorian commercial storefronts",
+  "c": "venue"
+ },
+ {
+  "t": "Hotel del Coronado",
+  "u": "/venues/hotel-del-coronado.html",
+  "d": "The sand at Coronado is famously golden — literally, due to trace amounts of mica in the sand that give it a shimmer you don&#x27;t see at other beaches. Backed",
+  "c": "venue"
+ },
+ {
+  "t": "Japanese Friendship Garden",
+  "u": "/venues/japanese-friendship-garden.html",
+  "d": "On Tuesdays, residents get free admission to rotating institutions through the Balboa Park Free Tuesday program. Even on a paid admission day, the park&#x27;s o",
+  "c": "venue"
+ },
+ {
+  "t": "La Jolla Cove",
+  "u": "/venues/la-jolla-cove.html",
+  "d": "La Jolla Cove is not a secret, but it&#x27;s on this list because it&#x27;s genuinely one of the most remarkable beach experiences in the country and deserves its re",
+  "c": "venue"
+ },
+ {
+  "t": "La Jolla",
+  "u": "/venues/la-jolla.html",
+  "d": "La Jolla Cove is not a secret, but it&#x27;s on this list because it&#x27;s genuinely one of the most remarkable beach experiences in the country and deserves its re",
+  "c": "venue"
+ },
+ {
+  "t": "Legoland California",
+  "u": "/venues/legoland-california.html",
+  "d": "Legoland California is a tourist attraction in Carlsbad. Editorial coverage of this spot is in our weekly guide.",
+  "c": "venue"
+ },
+ {
+  "t": "Little Italy",
+  "u": "/venues/little-italy.html",
+  "d": "San Diego has an embarrassment of riches when it comes to family activities. The combination of near-perfect weather, iconic wildlife institutions, and bea",
+  "c": "venue"
+ },
+ {
+  "t": "Los Peñasquitos Canyon Preserve",
+  "u": "/venues/los-peñasquitos-canyon-preserve.html",
+  "d": "Los Peñasquitos Canyon Preserve in Carmel Valley is a 4,000-acre urban wilderness with a creek-side trail system that feels significantly more remote than",
+  "c": "venue"
+ },
+ {
+  "t": "Maritime Museum of San Diego",
+  "u": "/venues/maritime-museum-of-san-diego.html",
+  "d": "The local museum calendar has more free or discounted days than most residents realize — Birch Aquarium at Scripps runs free admission for kids under 3, an",
+  "c": "venue"
+ },
+ {
+  "t": "Mission Bay Aquatic Center",
+  "u": "/venues/mission-bay-aquatic-center.html",
+  "d": "The park becomes the site of various free outdoor events through the year — check the city&#x27;s parks calendar for concerts, cultural festivals, and community",
+  "c": "venue"
+ },
+ {
+  "t": "Mission Bay Park",
+  "u": "/venues/mission-bay-park.html",
+  "d": "Mission Bay Park is one of the best municipal outdoor spaces in the country: 4,200 acres of water, parks, and beaches specifically designed for recreation.",
+  "c": "venue"
+ },
+ {
+  "t": "Mission Hills",
+  "u": "/venues/mission-hills.html",
+  "d": "San Diego has an embarrassment of riches when it comes to family activities. The combination of near-perfect weather, iconic wildlife institutions, and bea",
+  "c": "venue"
+ },
+ {
+  "t": "Mission Trails Regional Park",
+  "u": "/venues/mission-trails-regional-park.html",
+  "d": "Mission Trails Regional Park is one of the largest urban parks in the country — 7,200 acres of canyon, chaparral, and riparian woodland in the hills east o",
+  "c": "venue"
+ },
+ {
+  "t": "North Park",
+  "u": "/venues/north-park.html",
+  "d": "Whether you&#x27;re in a Craftsman bungalow in North Park, a modern home in Carmel Valley, or a coastal property in La Jolla, you need a cleaning service that u",
+  "c": "venue"
+ },
+ {
+  "t": "Pacific Beach",
+  "u": "/venues/pacific-beach.html",
+  "d": "Pacific Beach — PB to anyone who lives here — operates at a different frequency than the rest of San Diego&#x27;s coastline. The 3-mile boardwalk that runs from",
+  "c": "venue"
+ },
+ {
+  "t": "Pizza Port",
+  "u": "/venues/pizza-port.html",
+  "d": "Societe Brewing in Miramar has a beautiful indoor-outdoor tasting room where dogs are genuinely part of the vibe. Pizza Port in Ocean Beach has a front pat",
+  "c": "venue"
+ },
+ {
+  "t": "San Diego Central Library",
+  "u": "/venues/san-diego-central-library.html",
+  "d": "San Diego Central Library is a place in Downtown. Editorial coverage of this spot is in our weekly guide.",
+  "c": "venue"
+ },
+ {
+  "t": "San Diego Natural History Museum",
+  "u": "/venues/san-diego-natural-history-museum.html",
+  "d": "San Diego Natural History Museum is a museum in Balboa Park. Editorial coverage of this spot is in our weekly guide.",
+  "c": "venue"
+ },
+ {
+  "t": "San Diego Safari Park",
+  "u": "/venues/san-diego-safari-park.html",
+  "d": "San Diego Safari Park is a zoo in Escondido. Editorial coverage of this spot is in our weekly guide.",
+  "c": "venue"
+ },
+ {
+  "t": "San Diego Zoo",
+  "u": "/venues/san-diego-zoo.html",
+  "d": "The San Diego Zoo in Balboa Park remains one of the finest zoos on earth, and that distinction is hard-earned: 100 acres of naturalistic habitats, over 12,",
+  "c": "venue"
+ },
+ {
+  "t": "Scripps Institution of Oceanography",
+  "u": "/venues/scripps-institution-of-oceanography.html",
+  "d": "The aquarium is connected to the Scripps Institution of Oceanography and has an educational depth that better-marketed competitors lack. Admission is reaso",
+  "c": "venue"
+ },
+ {
+  "t": "Spreckels Organ Pavilion",
+  "u": "/venues/spreckels-organ-pavilion.html",
+  "d": "The Spreckels Organ Pavilion in Balboa Park hosts free public concerts every Sunday afternoon from 2-3pm year-round, making it one of the most consistent f",
+  "c": "venue"
+ },
+ {
+  "t": "Sunset Cliffs Natural Park",
+  "u": "/venues/sunset-cliffs-natural-park.html",
+  "d": "Sunset Cliffs Natural Park in Ocean Beach is a 68-acre coastal park where the land drops vertically to the Pacific — no entry fee, no facilities, just one",
+  "c": "venue"
+ },
+ {
+  "t": "Torrey Pines Gliderport",
+  "u": "/venues/torrey-pines-gliderport.html",
+  "d": "Black&#x27;s Beach is the clothing-optional beach tucked below the Torrey Pines Gliderport cliffs, accessible via a steep trail that keeps the casual visitor ou",
+  "c": "venue"
+ },
+ {
+  "t": "Torrey Pines State Natural Reserve",
+  "u": "/venues/torrey-pines-state-natural-reserve.html",
+  "d": "Torrey Pines State Natural Reserve sits above one of San Diego&#x27;s most beautiful stretches of coastline, and the beach below the cliffs — accessed via trail",
+  "c": "venue"
+ },
+ {
+  "t": "USS Midway Museum",
+  "u": "/venues/uss-midway-museum.html",
+  "d": "USS Midway Museum is a museum in Downtown. Editorial coverage of this spot is in our weekly guide.",
+  "c": "venue"
+ },
+ {
+  "t": "Waterfront Park",
+  "u": "/venues/waterfront-park.html",
+  "d": "The dining scene is excellent and diverse. The historical Italian-American character is still present in a handful of old-school restaurants, but it shares",
+  "c": "venue"
+ },
+ {
+  "t": "William Heath Davis House",
+  "u": "/venues/william-heath-davis-house.html",
+  "d": "The Gaslamp Quarter&#x27;s Victorian commercial architecture is one of San Diego&#x27;s genuine historical assets, and walking the district requires no admission. Th",
+  "c": "venue"
+ },
+ {
+  "t": "Little Italy · Food",
+  "u": "/districts.html#area1",
+  "d": "West Date Street · Piazza della Famiglia",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Balboa Park · Free",
+  "u": "/districts.html#area2",
+  "d": "Botanical Building · Spreckels Organ Pavilion",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "La Jolla · Date",
+  "u": "/districts.html#area3",
+  "d": "La Jolla Cove · Ellen Browning Scripps Park",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "North Park · Date",
+  "u": "/districts.html#area4",
+  "d": "University Avenue · North Park Observatory",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Ocean Beach · Food",
+  "u": "/districts.html#area5",
+  "d": "Newport Avenue · Ocean Beach shoreline",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Mission Beach · Family",
+  "u": "/districts.html#area6",
+  "d": "Belmont Park · Mission Beach boardwalk",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Pacific Beach · Outdoors",
+  "u": "/districts.html#area7",
+  "d": "Crystal Pier entrance · Law Street bluff",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Old Town · History",
+  "u": "/districts.html#area8",
+  "d": "Robinson-Rose House · Old Town plaza",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Barrio Logan · History",
+  "u": "/districts.html#area9",
+  "d": "Chicano Park · Logan Avenue",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Coronado · Day trip",
+  "u": "/districts.html#area10",
+  "d": "Ferry Landing · Orange Avenue",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Point Loma · Day trip",
+  "u": "/districts.html#area11",
+  "d": "Cabrillo National Monument · Point Loma tide pools",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Liberty Station · Family",
+  "u": "/districts.html#area12",
+  "d": "Liberty Public Market · NTC Park",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Hillcrest · Food",
+  "u": "/districts.html#area13",
+  "d": "Normal Street · University Avenue",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "South Park · Date",
+  "u": "/districts.html#area14",
+  "d": "Fern Street · Grape Street",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Golden Hill · Outdoors",
+  "u": "/districts.html#area15",
+  "d": "25th Street · Golden Hill Park",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "City Heights · Family",
+  "u": "/districts.html#area16",
+  "d": "City Heights Library · Officer Jeremy Henwood Memorial Park",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Kensington · Family",
+  "u": "/districts.html#area17",
+  "d": "Kensington sign · Kensington-Normal Heights Library",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Normal Heights · Food",
+  "u": "/districts.html#area18",
+  "d": "Adams Avenue · Adams Recreation Center",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "University City · Family",
+  "u": "/districts.html#area19",
+  "d": "Standley Park · University Community Library",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Mira Mesa · Family",
+  "u": "/districts.html#area20",
+  "d": "Mira Mesa Community Park · Mira Mesa Library",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Clairemont · Outdoors",
+  "u": "/districts.html#area21",
+  "d": "Marian Bear Memorial Park · Clairemont Town Square",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Linda Vista · Family",
+  "u": "/districts.html#area22",
+  "d": "Linda Vista Skateboard Park · Linda Vista Library",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Bird Rock · Date",
+  "u": "/districts.html#area23",
+  "d": "La Jolla Boulevard · Calumet Park",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Torrey Pines · Outdoors",
+  "u": "/districts.html#area24",
+  "d": "Torrey Pines State Natural Reserve · Torrey Pines State Beach",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Encinitas · Day trip",
+  "u": "/districts.html#area25",
+  "d": "South Coast Highway 101 · Moonlight State Beach",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Carlsbad · Day trip",
+  "u": "/districts.html#area26",
+  "d": "Carlsbad Village station · Carlsbad State Beach",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Julian · Day trip",
+  "u": "/districts.html#area27",
+  "d": "Main Street · Julian Pioneer Museum",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Escondido · Date",
+  "u": "/districts.html#area28",
+  "d": "Grand Avenue · California Center for the Arts",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "La Mesa · Food",
+  "u": "/districts.html#area29",
+  "d": "La Mesa Boulevard trolley stop · La Mesa Village",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Mission Bay · Outdoors",
+  "u": "/districts.html#area30",
+  "d": "Sail Bay · Fanuel Street Park",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "San Diego by neighborhood",
+  "u": "/districts.html",
+  "d": "Thirty local outings, from a single block to a day trip. Choose a first stop, then see where to go next.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Breakfast without a car",
+  "u": "/shortlist.html#item1",
+  "d": "Little Italy vs. La Mesa",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A first date by the sea",
+  "u": "/shortlist.html#item2",
+  "d": "Bird Rock vs. La Jolla",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Beach day with little kids",
+  "u": "/shortlist.html#item3",
+  "d": "Mission Bay vs. Mission Beach",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A free concert or a show",
+  "u": "/shortlist.html#item4",
+  "d": "Balboa Park vs. North Park",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "San Diego on foot",
+  "u": "/shortlist.html#item5",
+  "d": "Barrio Logan vs. Old Town",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "When relatives fly in early",
+  "u": "/shortlist.html#item6",
+  "d": "Liberty Station vs. Coronado",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Sunset with takeout",
+  "u": "/shortlist.html#item7",
+  "d": "Ocean Beach vs. Bird Rock",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A boardwalk for walkers",
+  "u": "/shortlist.html#item8",
+  "d": "Pacific Beach vs. Mission Beach",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "An afternoon for readers",
+  "u": "/shortlist.html#item9",
+  "d": "Kensington vs. City Heights",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Bring a sketchbook",
+  "u": "/shortlist.html#item10",
+  "d": "Balboa Park vs. Barrio Logan",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "First train trip with kids",
+  "u": "/shortlist.html#item11",
+  "d": "Carlsbad vs. La Mesa",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A coastal hike",
+  "u": "/shortlist.html#item12",
+  "d": "Torrey Pines vs. Point Loma",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Two ways to shop small",
+  "u": "/shortlist.html#item13",
+  "d": "South Park vs. Normal Heights",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Where to take a picnic",
+  "u": "/shortlist.html#item14",
+  "d": "Golden Hill vs. Mission Bay",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Leave downtown for dessert",
+  "u": "/shortlist.html#item15",
+  "d": "Julian vs. Hillcrest",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A night around a ticket",
+  "u": "/shortlist.html#item16",
+  "d": "Escondido vs. North Park",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "An easy day without sand",
+  "u": "/shortlist.html#item17",
+  "d": "Coronado vs. Bird Rock",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A break between errands",
+  "u": "/shortlist.html#item18",
+  "d": "Mira Mesa vs. University City",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A park for active teens",
+  "u": "/shortlist.html#item19",
+  "d": "Linda Vista vs. Mission Beach",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Market morning",
+  "u": "/shortlist.html#item20",
+  "d": "Little Italy vs. Hillcrest",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "North County lunch",
+  "u": "/shortlist.html#item21",
+  "d": "Encinitas vs. Carlsbad",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A short city hike",
+  "u": "/shortlist.html#item22",
+  "d": "Clairemont vs. Golden Hill",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A watery view for grandparents",
+  "u": "/shortlist.html#item23",
+  "d": "La Jolla vs. Coronado",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Neighborhood architecture",
+  "u": "/shortlist.html#item24",
+  "d": "Old Town vs. South Park",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "An outdoor lunch with picky eaters",
+  "u": "/shortlist.html#item25",
+  "d": "Liberty Station vs. Little Italy",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Bookend a museum visit",
+  "u": "/shortlist.html#item26",
+  "d": "Balboa Park vs. Golden Hill",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Coffee with a walk",
+  "u": "/shortlist.html#item27",
+  "d": "Bird Rock vs. Pacific Beach",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A Saturday photo challenge",
+  "u": "/shortlist.html#item28",
+  "d": "Barrio Logan vs. Coronado",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Where to bring binoculars",
+  "u": "/shortlist.html#item29",
+  "d": "Point Loma vs. La Jolla",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A backup for a closed trail",
+  "u": "/shortlist.html#item30",
+  "d": "Torrey Pines vs. Liberty Station",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A casual birthday",
+  "u": "/shortlist.html#item31",
+  "d": "Ocean Beach vs. North Park",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Best outing before nap time",
+  "u": "/shortlist.html#item32",
+  "d": "Kensington vs. Mission Bay",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Where to meet halfway through a bike ride",
+  "u": "/shortlist.html#item33",
+  "d": "Mission Bay vs. Pacific Beach",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A day for trolley fans",
+  "u": "/shortlist.html#item34",
+  "d": "La Mesa vs. Old Town",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "An early dinner with a view",
+  "u": "/shortlist.html#item35",
+  "d": "Ocean Beach vs. La Jolla",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Rainy afternoon reset",
+  "u": "/shortlist.html#item36",
+  "d": "University City vs. Liberty Station",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A coastal bookstore day",
+  "u": "/shortlist.html#item37",
+  "d": "Encinitas vs. Carlsbad",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A low-key anniversary",
+  "u": "/shortlist.html#item38",
+  "d": "South Park vs. Bird Rock",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A walk with a history buff",
+  "u": "/shortlist.html#item39",
+  "d": "Old Town vs. Point Loma",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Picnic without a cooler",
+  "u": "/shortlist.html#item40",
+  "d": "Little Italy vs. Liberty Station",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Two kinds of people-watching",
+  "u": "/shortlist.html#item41",
+  "d": "Mission Beach vs. Hillcrest",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Where to pass an hour",
+  "u": "/shortlist.html#item42",
+  "d": "Normal Heights vs. Kensington",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A place for a group photo",
+  "u": "/shortlist.html#item43",
+  "d": "Balboa Park vs. Coronado",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A day off midweek",
+  "u": "/shortlist.html#item44",
+  "d": "Clairemont vs. Julian",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A cold-weather beach plan",
+  "u": "/shortlist.html#item45",
+  "d": "Bird Rock vs. Ocean Beach",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Kids who like watching things move",
+  "u": "/shortlist.html#item46",
+  "d": "Linda Vista vs. Coronado",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A slow Sunday",
+  "u": "/shortlist.html#item47",
+  "d": "Balboa Park vs. City Heights",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A first look at the bay",
+  "u": "/shortlist.html#item48",
+  "d": "Mission Bay vs. Coronado",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Lunch with a souvenir",
+  "u": "/shortlist.html#item49",
+  "d": "Julian vs. Little Italy",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Where to end a North County drive",
+  "u": "/shortlist.html#item50",
+  "d": "Escondido vs. Encinitas",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Best of San Diego",
+  "u": "/shortlist.html",
+  "d": "Fifty choices for real afternoons. Compare two places, then follow either name for a plan.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A trolley Saturday",
+  "u": "/routes.html#item1",
+  "d": "Little Italy → Old Town",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Two views of the bay",
+  "u": "/routes.html#item2",
+  "d": "Coronado → Little Italy",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "North County by rail",
+  "u": "/routes.html#item3",
+  "d": "Carlsbad → Encinitas",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A Sunday in the park",
+  "u": "/routes.html#item4",
+  "d": "Golden Hill → Balboa Park",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Off the boardwalk",
+  "u": "/routes.html#item5",
+  "d": "Mission Beach → Mission Bay",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "An art walk in two acts",
+  "u": "/routes.html#item6",
+  "d": "Barrio Logan → South Park",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "One long Adams Avenue afternoon",
+  "u": "/routes.html#item7",
+  "d": "Normal Heights → Kensington",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A short bluff day",
+  "u": "/routes.html#item8",
+  "d": "La Jolla → Bird Rock",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Harbor history",
+  "u": "/routes.html#item9",
+  "d": "Liberty Station → Point Loma",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A low-key theater night",
+  "u": "/routes.html#item10",
+  "d": "Hillcrest → North Park",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A beach day in reverse",
+  "u": "/routes.html#item11",
+  "d": "Pacific Beach → Ocean Beach",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "From canyon to coast",
+  "u": "/routes.html#item12",
+  "d": "Clairemont → Torrey Pines",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Books and wheels",
+  "u": "/routes.html#item13",
+  "d": "Linda Vista → University City",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "East County slow day",
+  "u": "/routes.html#item14",
+  "d": "Julian → La Mesa",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A city break without a rental car",
+  "u": "/routes.html#item15",
+  "d": "Old Town → La Mesa",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A day around San Diego",
+  "u": "/routes.html",
+  "d": "Fifteen two-stop itineraries. Check opening days, travel times and reservations before heading out.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Before opening day",
+  "u": "/past.html#note1",
+  "d": "The 1915–16 exposition usually turns up in postcards as a finished city. The construction view lets you see how much of that skyline had to be made for the occasion.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A fair in your pocket",
+  "u": "/past.html#note2",
+  "d": "An admission ticket survives from the 1935–36 exposition. Look at how the designers squeezed the promise of an entire fair onto something small enough to lose in a pocket.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A park built for everyday life",
+  "u": "/past.html#note3",
+  "d": "A 1925 aerial labels buildings for industry and home economics. A decade after the first exposition, those names still tell you what visitors were supposed to learn.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Four names on one airfield",
+  "u": "/past.html#note4",
+  "d": "A 1935 aerial places Ryan Air and the Lindbergh terminal in the same frame. Trace the edge of the field before trying to locate today’s approach.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Meet me by the fountain",
+  "u": "/past.html#note5",
+  "d": "The city files this Balboa Park fountain under Bea Evenson’s name. Try identifying its plaza from the surrounding buildings before reading the caption.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A sailing ship off Point Loma",
+  "u": "/past.html#note6",
+  "d": "In the city’s 1887 view, the lighthouse supplies a fixed point. Cover the ship with a finger and see how much of the headland you still recognize.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A crossing above the canyon",
+  "u": "/past.html#note7",
+  "d": "The Quince Street footbridge appears in a 1970 photograph. A city street grid looks simple on paper until you see the gap this little bridge has to cross.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "The bridge the flood left behind",
+  "u": "/past.html#note8",
+  "d": "The remains of the Old Town bridge after the 1916 flood make the San Diego River easier to imagine at full force than a dry-season crossing does.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Where the Star of India used to sit",
+  "u": "/past.html#note9",
+  "d": "The city photographed the ship at Broadway Pier in 1933. The pier in the title is your first clue to how the waterfront has changed.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A chicken at the press conference",
+  "u": "/past.html#note10",
+  "d": "In 1978 Mayor Pete Wilson shared a press conference with the KGB Chicken. See whether you can keep your attention on the elected official.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A beach designed for play",
+  "u": "/past.html#note11",
+  "d": "Study the 1927 aerial of Belmont Park. Find the line between the amusement area and the sand, then compare it with a walk along Mission Beach today.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Two downtown errands in one frame",
+  "u": "/past.html#note12",
+  "d": "The city’s 1939 aerial pairs the post office with the Carnegie Library. Follow the streets between them to picture a downtown afternoon before email.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A junior company takes on opera",
+  "u": "/past.html#note13",
+  "d": "In 1952 San Diego Junior Theatre put on The Bartered Bride. The city kept a photograph of the production alongside its records of local organizations.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "South Bay from overhead",
+  "u": "/past.html#note14",
+  "d": "A 1934 aerial catches destroyers in the bay. Look at the space between hulls to get a sense of the scale of the anchorage.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "The working waterfront",
+  "u": "/past.html#note15",
+  "d": "Babcock and Story Wharf appears in an 1887 photograph. Start at the water and work inland to see how closely the city was arranged around a ship’s arrival.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Finding the campus in 1936",
+  "u": "/past.html#note16",
+  "d": "The aerial view of San Diego State rewards a slow look. Pick one building as an anchor before trying to trace a familiar path across campus.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Long before the arena",
+  "u": "/past.html#note17",
+  "d": "A 1914 team portrait preserves the Rose Park basketball champions. Check the shoes and uniforms before you look for the ball.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "When the Beach Boys played Balboa Stadium",
+  "u": "/past.html#note18",
+  "d": "The city’s sports archive makes room for a 1975 concert. Look for the way the stage changes where a stadium crowd faces.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "How to get to the fair",
+  "u": "/past.html#note19",
+  "d": "The exposition’s buses earned their own 1935–36 archive photograph. Moving a crowd through the city was part of putting on the show.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "University Avenue on an ordinary day",
+  "u": "/past.html#note20",
+  "d": "At Central Avenue in the 1960s, the everyday street was the subject. Look past the cars and see which shopfront shapes have survived.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "San Diego in twenty stories",
+  "u": "/past.html",
+  "d": "A closer look at the city through its own historical photographs.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Black's Beach",
+  "u": "/places.html#spot1",
+  "d": "Beach · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Children's Pool",
+  "u": "/places.html#spot2",
+  "d": "Beach · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "La Jolla Cove",
+  "u": "/places.html#spot3",
+  "d": "Beach · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "La Jolla Shores",
+  "u": "/places.html#spot4",
+  "d": "Beach · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Mission Bay Beaches",
+  "u": "/places.html#spot5",
+  "d": "Beach · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Mission Beach",
+  "u": "/places.html#spot6",
+  "d": "Beach · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "North Pacific Beach",
+  "u": "/places.html#spot7",
+  "d": "Beach · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Ocean Beach",
+  "u": "/places.html#spot8",
+  "d": "Beach · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Pacific Beach",
+  "u": "/places.html#spot9",
+  "d": "Beach · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "South Mission Beach",
+  "u": "/places.html#spot10",
+  "d": "Beach · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Windansea Beach",
+  "u": "/places.html#spot11",
+  "d": "Beach · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Adams Recreation Center",
+  "u": "/places.html#spot12",
+  "d": "Recreation · 3491 Adams Ave. San Diego 92116",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Allied Gardens Recreation Center",
+  "u": "/places.html#spot13",
+  "d": "Recreation · 5155 Greenbrier Ave. San Diego 92120",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Azalea Recreation Center",
+  "u": "/places.html#spot14",
+  "d": "Recreation · 2596 Violet St. San Diego 92105",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Bay Terraces Community & Senior Center",
+  "u": "/places.html#spot15",
+  "d": "Recreation · 7445 Tooma St. San Diego 92139",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Black Mountain Multipurpose Center",
+  "u": "/places.html#spot16",
+  "d": "Recreation · 9353 Oviedo St. San Diego 92129",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Cabrillo Recreation Center",
+  "u": "/places.html#spot17",
+  "d": "Recreation · 3051 Cañon St. San Diego 92106",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Cadman Recreation Center",
+  "u": "/places.html#spot18",
+  "d": "Recreation · 4280 Avati Drive San Diego 92117",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Carmel Mountain Ranch / Sabre Springs Recreation Center",
+  "u": "/places.html#spot19",
+  "d": "Recreation · 10152 Rancho Carmel Drive San Diego 92128",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Carmel Valley Recreation Center",
+  "u": "/places.html#spot20",
+  "d": "Recreation · 3777 Townsgate Drive San Diego 92130",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Chollas Lake Park",
+  "u": "/places.html#spot21",
+  "d": "Recreation · 6350 College Grove Drive San Diego 92105",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "City Heights Recreation Swim & Tennis Center",
+  "u": "/places.html#spot22",
+  "d": "Recreation · 4380 Landis St. San Diego 92105",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Colina Del Sol Recreation Center",
+  "u": "/places.html#spot23",
+  "d": "Recreation · 5319 Orange Ave. San Diego 92115",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Doyle Recreation Center",
+  "u": "/places.html#spot24",
+  "d": "Recreation · 8175 Regents Road San Diego 92122",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Dr. Martin Luther King Jr. Recreation Center",
+  "u": "/places.html#spot25",
+  "d": "Recreation · 6401 Skyline Drive San Diego 92114",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "East Village Community Park",
+  "u": "/places.html#spot26",
+  "d": "Recreation · 1338 G Street San Diego 92101",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Encanto Recreation Center",
+  "u": "/places.html#spot27",
+  "d": "Recreation · 6508 Wunderlin Ave. San Diego 92114",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Golden Hill Recreation Center",
+  "u": "/places.html#spot28",
+  "d": "Recreation · 2600 Golf Course Drive San Diego 92102",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Hilltop Recreation Center",
+  "u": "/places.html#spot29",
+  "d": "Recreation · 9711 Oviedo Way San Diego 92129",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Hourglass Field Community Park and Fieldhouse",
+  "u": "/places.html#spot30",
+  "d": "Recreation · 10440 Black Mountain Road San Diego 92126",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Kearny Mesa Recreation Center",
+  "u": "/places.html#spot31",
+  "d": "Recreation · 3170 Armstrong St. San Diego 92111",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "La Jolla Recreation Center",
+  "u": "/places.html#spot32",
+  "d": "Recreation · 615 Prospect St. San Diego 92037",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Linda Vista Recreation Center",
+  "u": "/places.html#spot33",
+  "d": "Recreation · 7064 Levant St. San Diego 92111",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Lois J. Mangarelli (Canyonside) Recreation Center",
+  "u": "/places.html#spot34",
+  "d": "Recreation · 12350 Black Mountain Road San Diego 92129",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Lopez Ridge Recreation Center",
+  "u": "/places.html#spot35",
+  "d": "Recreation · 7245 Calle Cristobal San Diego 92126",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Memorial Recreation Center",
+  "u": "/places.html#spot36",
+  "d": "Recreation · 2902 Marcy Ave. San Diego 92113",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Mid-City Gymnasium",
+  "u": "/places.html#spot37",
+  "d": "Recreation · 4302 Landis St. San Diego 92105",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Mira Mesa Recreation Center",
+  "u": "/places.html#spot38",
+  "d": "Recreation · 8575 New Salem St. San Diego 92126",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Montgomery-Waller Recreation Center",
+  "u": "/places.html#spot39",
+  "d": "Recreation · 3020 Coronado Ave. San Diego 92154",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Morley Field Sports Complex",
+  "u": "/places.html#spot40",
+  "d": "Recreation · 2221 Morley Field Drive San Diego 92104",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Mountain View Community Center at Neal Petties",
+  "u": "/places.html#spot41",
+  "d": "Recreation · 641 S. Boundary St. San Diego 92113",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Municipal Gymnasium (Morley Field Sports Complex)",
+  "u": "/places.html#spot42",
+  "d": "Recreation · 2111 Pan American Plaza San Diego 92101",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Nobel Athletic Fields and Recreation Center",
+  "u": "/places.html#spot43",
+  "d": "Recreation · 8810 Judicial Drive San Diego 92122",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "North Clairemont Recreation Center",
+  "u": "/places.html#spot44",
+  "d": "Recreation · 4421 Bannock Ave. San Diego 92117",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "North Park Recreation Center",
+  "u": "/places.html#spot45",
+  "d": "Recreation · 4044 Idaho St. San Diego 92104",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Ocean Air Recreation Center",
+  "u": "/places.html#spot46",
+  "d": "Recreation · 4770 Fairport Way San Diego 92130",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Ocean Beach Recreation Center",
+  "u": "/places.html#spot47",
+  "d": "Recreation · 4726 Santa Monica Ave. San Diego 92107",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Pacific Beach Recreation Center",
+  "u": "/places.html#spot48",
+  "d": "Recreation · 1405 Diamond St. San Diego 92109",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Pacific Highlands Ranch Recreation Center",
+  "u": "/places.html#spot49",
+  "d": "Recreation · 5977 Village Center Loop Road San Diego 92130",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Paradise Hills Recreation Center",
+  "u": "/places.html#spot50",
+  "d": "Recreation · 6610 Potomac St. San Diego 92139",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Park De La Cruz Gymnasium",
+  "u": "/places.html#spot51",
+  "d": "Recreation · 3911 Landis St. San Diego 92105",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Penn Athletic Field",
+  "u": "/places.html#spot52",
+  "d": "Recreation · 2555 Dusk Drive San Diego 92139",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Presidio Recreation Center",
+  "u": "/places.html#spot53",
+  "d": "Recreation · 2811 Jackson St. San Diego 92110",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Rancho Bernardo Glassman Recreation Center",
+  "u": "/places.html#spot54",
+  "d": "Recreation · 18448 West Bernardo Drive San Diego 92127",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Robb Athletic Field",
+  "u": "/places.html#spot55",
+  "d": "Recreation · 2525 Bacon St. San Diego 92107",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "San Carlos Recreation Center",
+  "u": "/places.html#spot56",
+  "d": "Recreation · 6445 Lake Badin Ave. San Diego 92119",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "San Ysidro Community Activity Center",
+  "u": "/places.html#spot57",
+  "d": "Recreation · 179 Diza Road San Ysidro 92173",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "San Ysidro Teen Center",
+  "u": "/places.html#spot58",
+  "d": "Recreation · 101 W San Ysidro Blvd. San Ysidro 92173",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Santa Clara Recreation Center",
+  "u": "/places.html#spot59",
+  "d": "Recreation · 1008 Santa Clara Place San Diego 92109",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Scripps Ranch Community Recreation Center",
+  "u": "/places.html#spot60",
+  "d": "Recreation · 11454 Blue Cypress Drive San Diego 92131",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Serra Mesa Recreation Center",
+  "u": "/places.html#spot61",
+  "d": "Recreation · 9020 Village Glen Drive San Diego 92123",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Silver Wing Recreation Center",
+  "u": "/places.html#spot62",
+  "d": "Recreation · 3737 Arey Drive San Diego 92154",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Skyline Hills Recreation Center",
+  "u": "/places.html#spot63",
+  "d": "Recreation · 8285 Skyline Drive San Diego 92114",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "South Bay Recreation Center",
+  "u": "/places.html#spot64",
+  "d": "Recreation · 1885 Coronado Ave. San Diego 92154",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "South Clairemont Recreation Center",
+  "u": "/places.html#spot65",
+  "d": "Recreation · 3605 Clairemont Drive San Diego 92117",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Southcrest Recreation Center",
+  "u": "/places.html#spot66",
+  "d": "Recreation · 4149 Newton Ave. San Diego 92113",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Standley Recreation Center",
+  "u": "/places.html#spot67",
+  "d": "Recreation · 3585 Governor Drive San Diego 92122",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Stockton Recreation Center",
+  "u": "/places.html#spot68",
+  "d": "Recreation · 330 32nd St. San Diego 92102",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Tecolote Recreation Center",
+  "u": "/places.html#spot69",
+  "d": "Recreation · 4675 Tecolote Road San Diego 92110",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Tierrasanta Recreation Center",
+  "u": "/places.html#spot70",
+  "d": "Recreation · 11220 Clairemont Mesa Blvd. San Diego 92124",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Willie Henderson Sports Complex",
+  "u": "/places.html#spot71",
+  "d": "Recreation · 1035 S. 45th St. San Diego 92113",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Allied Gardens/Benjamin Library",
+  "u": "/places.html#spot72",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Balboa Library",
+  "u": "/places.html#spot73",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Carmel Mountain Ranch Library",
+  "u": "/places.html#spot74",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Carmel Valley Library",
+  "u": "/places.html#spot75",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "City Heights/Weingart Library",
+  "u": "/places.html#spot76",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Clairemont Library",
+  "u": "/places.html#spot77",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "College-Rolando Library",
+  "u": "/places.html#spot78",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Kensington-Normal Heights Library",
+  "u": "/places.html#spot79",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "La Jolla/Riford Library",
+  "u": "/places.html#spot80",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Linda Vista Library",
+  "u": "/places.html#spot81",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Logan Heights Library",
+  "u": "/places.html#spot82",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Mira Mesa Library",
+  "u": "/places.html#spot83",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Mission Hills-Hillcrest/Knox Library",
+  "u": "/places.html#spot84",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Mission Valley Library",
+  "u": "/places.html#spot85",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Mountain View/Beckwourth Library",
+  "u": "/places.html#spot86",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "North Clairemont Library",
+  "u": "/places.html#spot87",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "North Park Library",
+  "u": "/places.html#spot88",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "North University Community Library",
+  "u": "/places.html#spot89",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Oak Park Library",
+  "u": "/places.html#spot90",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Ocean Beach Library",
+  "u": "/places.html#spot91",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Otay Mesa-Nestor Library",
+  "u": "/places.html#spot92",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Pacific Beach/Taylor Library",
+  "u": "/places.html#spot93",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Paradise Hills Library",
+  "u": "/places.html#spot94",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Point Loma/Hervey Library",
+  "u": "/places.html#spot95",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Rancho Bernardo Library",
+  "u": "/places.html#spot96",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Rancho Peñasquitos Library",
+  "u": "/places.html#spot97",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "San Carlos Library",
+  "u": "/places.html#spot98",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "San Ysidro Library",
+  "u": "/places.html#spot99",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Scripps Miramar Ranch Library",
+  "u": "/places.html#spot100",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Serra Mesa-Kearny Mesa Library",
+  "u": "/places.html#spot101",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Skyline Hills Library",
+  "u": "/places.html#spot102",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Tierrasanta Library",
+  "u": "/places.html#spot103",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "University Community Library",
+  "u": "/places.html#spot104",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "University Heights Library",
+  "u": "/places.html#spot105",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Valencia Park/Malcolm X Library",
+  "u": "/places.html#spot106",
+  "d": "Library · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Balboa Park Botanical Building & Gardens",
+  "u": "/places.html#spot107",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Barona Cultural Center & Museum",
+  "u": "/places.html#spot108",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Birch Aquarium at Scripps",
+  "u": "/places.html#spot109",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Bonita Museum & Cultural Center",
+  "u": "/places.html#spot110",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Brain Observatory",
+  "u": "/places.html#spot111",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "CA State Parks – San Diego Coast District",
+  "u": "/places.html#spot112",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Cabrillo National Monument",
+  "u": "/places.html#spot113",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "California Center for the Arts Museum, Escondido",
+  "u": "/places.html#spot114",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "California Surf Museum",
+  "u": "/places.html#spot115",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Centro Cultural de la Raza",
+  "u": "/places.html#spot116",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Chicano Park Museum and Cultural Center",
+  "u": "/places.html#spot117",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Children’s Museum of Discovery",
+  "u": "/places.html#spot118",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Comic-Con Museum",
+  "u": "/places.html#spot119",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Coronado Historical Association",
+  "u": "/places.html#spot120",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Deer Park Winery & Auto Museum",
+  "u": "/places.html#spot121",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Dorothea Laub Balboa Park Carousel",
+  "u": "/places.html#spot122",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Encinitas Historical Society and the 1883 Schoolhouse",
+  "u": "/places.html#spot123",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Fleet Science Center",
+  "u": "/places.html#spot124",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Gaslamp Museum at the Davis-Horton House",
+  "u": "/places.html#spot125",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "GIA (Gemological Institute of America) Museum",
+  "u": "/places.html#spot126",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Green Dragon Tavern & Museum",
+  "u": "/places.html#spot127",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Heritage of the Americas Museum",
+  "u": "/places.html#spot128",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Ilan-Lael Foundation",
+  "u": "/places.html#spot129",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Institute of Contemporary Art (ICA) Central",
+  "u": "/places.html#spot130",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Institute of Contemporary Art (ICA) North",
+  "u": "/places.html#spot131",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "JA Cooley Museum",
+  "u": "/places.html#spot132",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Japanese Friendship Garden and Museum",
+  "u": "/places.html#spot133",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Junípero Serra Museum",
+  "u": "/places.html#spot134",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "La Mesa Depot Museum",
+  "u": "/places.html#spot135",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Lambda Archives of San Diego",
+  "u": "/places.html#spot136",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "LEGOLAND® California Resort and SEA LIFE® Aquarium",
+  "u": "/places.html#spot137",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Lemon Grove Parsonage Museum",
+  "u": "/places.html#spot138",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Living Coast Discovery Center",
+  "u": "/places.html#spot139",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Marine Corps Recruit Depot Command Museum San Diego",
+  "u": "/places.html#spot140",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Maritime Museum of San Diego",
+  "u": "/places.html#spot141",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Marston House Museum and Gardens",
+  "u": "/places.html#spot142",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Mingei International Museum",
+  "u": "/places.html#spot143",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Miniature Engineering Craftsmanship Museum",
+  "u": "/places.html#spot144",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Mission San Luis Rey",
+  "u": "/places.html#spot145",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Mt. Soledad National Veterans Memorial",
+  "u": "/places.html#spot146",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Museum of Contemporary Art San Diego (La Jolla)",
+  "u": "/places.html#spot147",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Museum of History and Culture La Jolla",
+  "u": "/places.html#spot148",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Museum of Making Music",
+  "u": "/places.html#spot149",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Museum of Photographic Arts at The San Diego Museum of Art",
+  "u": "/places.html#spot150",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Museum of Us",
+  "u": "/places.html#spot151",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Nautical History Gallery & Museum",
+  "u": "/places.html#spot152",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Navy SEAL Museum San Diego",
+  "u": "/places.html#spot153",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "New Americans Museum",
+  "u": "/places.html#spot154",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Oceanside Museum of Art (OMA)",
+  "u": "/places.html#spot155",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Olaf Wieghorst Museum",
+  "u": "/places.html#spot156",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Old Town San Diego State Historic Park",
+  "u": "/places.html#spot157",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Pacific Southwest Railway Museum",
+  "u": "/places.html#spot158",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "RUTH: Remember Us The Holocaust",
+  "u": "/places.html#spot159",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "San Diego African American Museum of Fine Art",
+  "u": "/places.html#spot160",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "San Diego Air & Space Museum",
+  "u": "/places.html#spot161",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "San Diego Archaeological Center",
+  "u": "/places.html#spot162",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "San Diego Automotive Museum",
+  "u": "/places.html#spot163",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "San Diego Botanic Garden",
+  "u": "/places.html#spot164",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "San Diego Chinese Historical Museum",
+  "u": "/places.html#spot165",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "San Diego History Center",
+  "u": "/places.html#spot166",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "San Diego International Airport Arts Program",
+  "u": "/places.html#spot167",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "San Diego Model Railroad Museum",
+  "u": "/places.html#spot168",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "San Diego Museum of Art",
+  "u": "/places.html#spot169",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "San Diego Natural History Museum (The Nat)",
+  "u": "/places.html#spot170",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "San Diego Police Museum",
+  "u": "/places.html#spot171",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "San Diego Watercolor Society",
+  "u": "/places.html#spot172",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Save Our Heritage Organisation (SOHO)",
+  "u": "/places.html#spot173",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "The New Children’s Museum",
+  "u": "/places.html#spot174",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "The Water Conservation Garden",
+  "u": "/places.html#spot175",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Tijuana Estuary Visitor Center",
+  "u": "/places.html#spot176",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Torrey Pines State Natural Reserve",
+  "u": "/places.html#spot177",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "USS Midway Museum",
+  "u": "/places.html#spot178",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Vanguard Culture",
+  "u": "/places.html#spot179",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Visions Museum of Textile Art",
+  "u": "/places.html#spot180",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Warner-Carrillo Ranch House",
+  "u": "/places.html#spot181",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "We The People Museum",
+  "u": "/places.html#spot182",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Whaley House Museum",
+  "u": "/places.html#spot183",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "WorldBeat Cultural Center",
+  "u": "/places.html#spot184",
+  "d": "Museum & culture · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Allied Gardens Pool",
+  "u": "/places.html#spot185",
+  "d": "Pool · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Bud Kearns Memorial Pool",
+  "u": "/places.html#spot186",
+  "d": "Pool · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Carmel Mountain Community Pool",
+  "u": "/places.html#spot187",
+  "d": "Pool · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Carmel Valley Pool",
+  "u": "/places.html#spot188",
+  "d": "Pool · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "City Heights Swim Center",
+  "u": "/places.html#spot189",
+  "d": "Pool · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Clairemont Pool",
+  "u": "/places.html#spot190",
+  "d": "Pool · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Colina del Sol Pool",
+  "u": "/places.html#spot191",
+  "d": "Pool · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Dr. Martin Luther King Jr. Pool",
+  "u": "/places.html#spot192",
+  "d": "Pool · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Kearny Mesa Pool",
+  "u": "/places.html#spot193",
+  "d": "Pool · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Memorial Pool",
+  "u": "/places.html#spot194",
+  "d": "Pool · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Mira Mesa Aquatic Complex",
+  "u": "/places.html#spot195",
+  "d": "Pool · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Ned Baumer Aquatic Center",
+  "u": "/places.html#spot196",
+  "d": "Pool · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Swanson Memorial Pool",
+  "u": "/places.html#spot197",
+  "d": "Pool · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Tierrasanta Community Pool",
+  "u": "/places.html#spot198",
+  "d": "Pool · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Vista Terrace Pool",
+  "u": "/places.html#spot199",
+  "d": "Pool · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Bill and Maxine Wilson Skate Park",
+  "u": "/places.html#spot200",
+  "d": "Skate park · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Carmel Valley Skate Park",
+  "u": "/places.html#spot201",
+  "d": "Skate park · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Central Avenue Park Skate Plaza",
+  "u": "/places.html#spot202",
+  "d": "Skate park · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Cesar Solis Skate Park",
+  "u": "/places.html#spot203",
+  "d": "Skate park · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Charles L. Lewis Memorial Skate Park",
+  "u": "/places.html#spot204",
+  "d": "Skate park · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Chicano Park Skate Park",
+  "u": "/places.html#spot205",
+  "d": "Skate park · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Del Sur Skate Park",
+  "u": "/places.html#spot206",
+  "d": "Skate park · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Linda Vista Skateboard Park",
+  "u": "/places.html#spot207",
+  "d": "Skate park · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Pacific Highlands Skate Park",
+  "u": "/places.html#spot208",
+  "d": "Skate park · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Park de La Cruz Skate Park",
+  "u": "/places.html#spot209",
+  "d": "Skate park · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Rancho Peñasquitos Skate Park",
+  "u": "/places.html#spot210",
+  "d": "Skate park · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Robb Field Skate Park",
+  "u": "/places.html#spot211",
+  "d": "Skate park · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Southcrest Trails Skate Park",
+  "u": "/places.html#spot212",
+  "d": "Skate park · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "4S Ranch Community Park",
+  "u": "/places.html#spot213",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "4S Ranch Heritage Park",
+  "u": "/places.html#spot214",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "4S Ranch Homestead Park",
+  "u": "/places.html#spot215",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "4S Ranch Liberty Park",
+  "u": "/places.html#spot216",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "4S Ranch Patriot Park",
+  "u": "/places.html#spot217",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "4S Ranch Sports Park",
+  "u": "/places.html#spot218",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Adams County Park",
+  "u": "/places.html#spot219",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Agua Caliente County Park",
+  "u": "/places.html#spot220",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Archery Range at Kumeyaay Valley County Park",
+  "u": "/places.html#spot221",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Bancroft County Park",
+  "u": "/places.html#spot222",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Barnett Ranch County Preserve",
+  "u": "/places.html#spot223",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Borrego Springs County Park",
+  "u": "/places.html#spot224",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Boulder Oaks County Preserve",
+  "u": "/places.html#spot225",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Cactus County Park",
+  "u": "/places.html#spot226",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Calavo County Park",
+  "u": "/places.html#spot227",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Campo Stone Store",
+  "u": "/places.html#spot228",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Clemmens Lane County Park",
+  "u": "/places.html#spot229",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Cole Grade County Park",
+  "u": "/places.html#spot230",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Collier County Park",
+  "u": "/places.html#spot231",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Cottonwood County Park",
+  "u": "/places.html#spot232",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Damon Lane County Park",
+  "u": "/places.html#spot233",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Del Dios Highlands County Preserve",
+  "u": "/places.html#spot234",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Dianne Jacob Lakeside Equestrian Park",
+  "u": "/places.html#spot235",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Dictionary Hill County Preserve",
+  "u": "/places.html#spot236",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Don Dussault County Park",
+  "u": "/places.html#spot237",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Dos Picos County Park",
+  "u": "/places.html#spot238",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Eastview County Park",
+  "u": "/places.html#spot239",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "El Capitan County Preserve",
+  "u": "/places.html#spot240",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "El Monte County Park",
+  "u": "/places.html#spot241",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Epicentre (Mira Mesa)",
+  "u": "/places.html#spot242",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Eucalyptus County Park",
+  "u": "/places.html#spot243",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Estrella County Park",
+  "u": "/places.html#spot244",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Fallbrook Community Center",
+  "u": "/places.html#spot245",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Felicita County Park",
+  "u": "/places.html#spot246",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Flinn Springs County Park",
+  "u": "/places.html#spot247",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Four Gee Park",
+  "u": "/places.html#spot248",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Goodland Acres County Park",
+  "u": "/places.html#spot249",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Greg Cox Bike Park",
+  "u": "/places.html#spot250",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Guajome Adobe",
+  "u": "/places.html#spot251",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Guajome Regional Park",
+  "u": "/places.html#spot252",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Harmony Grove Village 4th of July Park",
+  "u": "/places.html#spot253",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Harmony Grove Village Community Park",
+  "u": "/places.html#spot254",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Harmony Grove Village Equestrian Park",
+  "u": "/places.html#spot255",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Harvest County Park",
+  "u": "/places.html#spot256",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "William Heise County Park",
+  "u": "/places.html#spot257",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Hellhole Canyon County Preserve",
+  "u": "/places.html#spot258",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Heritage County Park",
+  "u": "/places.html#spot259",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Hillsdale County Park",
+  "u": "/places.html#spot260",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Hilton Head County Park",
+  "u": "/places.html#spot261",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Holly Oaks County Park",
+  "u": "/places.html#spot262",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Horse Creek Ridge County Park",
+  "u": "/places.html#spot263",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Ildica County Park",
+  "u": "/places.html#spot264",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "In-Ko-Pah County Park",
+  "u": "/places.html#spot265",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Jess Martin County Park",
+  "u": "/places.html#spot266",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Lake Morena County Park",
+  "u": "/places.html#spot267",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Lakeside Baseball Park",
+  "u": "/places.html#spot268",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Lakeside Community Center",
+  "u": "/places.html#spot269",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Lakeside Linkage County Preserve",
+  "u": "/places.html#spot270",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Lakeside Teen Center",
+  "u": "/places.html#spot271",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Lamar County Park",
+  "u": "/places.html#spot272",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Lincoln Acres County Park",
+  "u": "/places.html#spot273",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Lindo Lake County Park",
+  "u": "/places.html#spot274",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Live Oak County Park",
+  "u": "/places.html#spot275",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Lonny Brewer County Park",
+  "u": "/places.html#spot276",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Los Penasquitos Canyon County Preserve",
+  "u": "/places.html#spot277",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Los Penasquitos Ranch House",
+  "u": "/places.html#spot278",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Louis A. Stelzer County Park",
+  "u": "/places.html#spot279",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Luelf Pond County Preserve",
+  "u": "/places.html#spot280",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Lusardi Creek County Preserve",
+  "u": "/places.html#spot281",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Morrison Pond",
+  "u": "/places.html#spot282",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Mt. Gower County Preserve",
+  "u": "/places.html#spot283",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Mt. Woodson Gateway County Preserve",
+  "u": "/places.html#spot284",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Nancy Jane County Park",
+  "u": "/places.html#spot285",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Oakoasis County Preserve",
+  "u": "/places.html#spot286",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Old Ironsides County Park",
+  "u": "/places.html#spot287",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Otay Lakes County Park",
+  "u": "/places.html#spot288",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Otay Valley Regional Park",
+  "u": "/places.html#spot289",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Palomar Mountain County Park",
+  "u": "/places.html#spot290",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Pine Valley County Park",
+  "u": "/places.html#spot291",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Pioneer County Park",
+  "u": "/places.html#spot292",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Potrero County Park",
+  "u": "/places.html#spot293",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Provence House",
+  "u": "/places.html#spot294",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Rainbow County Park",
+  "u": "/places.html#spot295",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Ramona Grasslands County Preserve",
+  "u": "/places.html#spot296",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Rancho Lilac Preserve",
+  "u": "/places.html#spot297",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "San Dieguito County Park",
+  "u": "/places.html#spot298",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "San Elijo Lagoon Ecological Reserve",
+  "u": "/places.html#spot299",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Santa Margarita County Preserve",
+  "u": "/places.html#spot300",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Santa Ysabel East & West County Preserves",
+  "u": "/places.html#spot301",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Santa Ysabel Nature Center",
+  "u": "/places.html#spot302",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Simon County Preserve",
+  "u": "/places.html#spot303",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "South Lane County Park",
+  "u": "/places.html#spot304",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Spring Valley County Park",
+  "u": "/places.html#spot305",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Spring Valley Community Center",
+  "u": "/places.html#spot306",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Spring Valley Gymnasium",
+  "u": "/places.html#spot307",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Steele Canyon County Park",
+  "u": "/places.html#spot308",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Sweetwater Bike Park",
+  "u": "/places.html#spot309",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Sweetwater Community Garden",
+  "u": "/places.html#spot310",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Sweetwater Lane County Park",
+  "u": "/places.html#spot311",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Sweetwater Place County Park",
+  "u": "/places.html#spot312",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Sweetwater Regional Park",
+  "u": "/places.html#spot313",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Sycamore Canyon/Goodan Ranch County Preserve",
+  "u": "/places.html#spot314",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Tijuana River Valley Regional Park",
+  "u": "/places.html#spot315",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Tijuana River Valley Regional Park Campground",
+  "u": "/places.html#spot316",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Vallecito County Park",
+  "u": "/places.html#spot317",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Valley Center Community Park",
+  "u": "/places.html#spot318",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Village View County Park",
+  "u": "/places.html#spot319",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Volcan Mountain Wilderness Preserve",
+  "u": "/places.html#spot320",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Waterfront Park",
+  "u": "/places.html#spot321",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Wilderness Gardens County Preserve",
+  "u": "/places.html#spot322",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Willow Grove County Park",
+  "u": "/places.html#spot323",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Woodhaven County Park",
+  "u": "/places.html#spot324",
+  "d": "County parks & facilities · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "1915-16 Expo",
+  "u": "/places.html#spot325",
+  "d": "Local history · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "1935-36 Expo",
+  "u": "/places.html#spot326",
+  "d": "Local history · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Aerial Views",
+  "u": "/places.html#spot327",
+  "d": "Local history · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Airports",
+  "u": "/places.html#spot328",
+  "d": "Local history · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Balboa Park",
+  "u": "/places.html#spot329",
+  "d": "Local history · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Beaches",
+  "u": "/places.html#spot330",
+  "d": "Local history · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Community",
+  "u": "/places.html#spot331",
+  "d": "Local history · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Dams and Reservoirs",
+  "u": "/places.html#spot332",
+  "d": "Local history · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Downtown San Diego",
+  "u": "/places.html#spot333",
+  "d": "Local history · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Elected Officials",
+  "u": "/places.html#spot334",
+  "d": "Local history · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Entertainment",
+  "u": "/places.html#spot335",
+  "d": "Local history · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Government Buildings",
+  "u": "/places.html#spot336",
+  "d": "Local history · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Military",
+  "u": "/places.html#spot337",
+  "d": "Local history · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "San Diego Notables",
+  "u": "/places.html#spot338",
+  "d": "Local history · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Schools and Universities",
+  "u": "/places.html#spot339",
+  "d": "Local history · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Sports and Fitness",
+  "u": "/places.html#spot340",
+  "d": "Local history · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Stadiums",
+  "u": "/places.html#spot341",
+  "d": "Local history · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Transportation",
+  "u": "/places.html#spot342",
+  "d": "Local history · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Barrio Logan",
+  "u": "/places.html#spot343",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Black Mountain Ranch",
+  "u": "/places.html#spot344",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Carmel Mountain Ranch",
+  "u": "/places.html#spot345",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Carmel Valley",
+  "u": "/places.html#spot346",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Chollas Valley/Encanto Neighborhoods",
+  "u": "/places.html#spot347",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "City Heights",
+  "u": "/places.html#spot348",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Clairemont Mesa",
+  "u": "/places.html#spot349",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "College Area",
+  "u": "/places.html#spot350",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Del Mar Mesa",
+  "u": "/places.html#spot351",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "East Elliott",
+  "u": "/places.html#spot352",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Eastern Area",
+  "u": "/places.html#spot353",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Fairbanks Ranch Country Club",
+  "u": "/places.html#spot354",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Greater Golden Hill",
+  "u": "/places.html#spot355",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Kearny Mesa",
+  "u": "/places.html#spot356",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Kensington-Talmadge",
+  "u": "/places.html#spot357",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "La Jolla",
+  "u": "/places.html#spot358",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Linda Vista",
+  "u": "/places.html#spot359",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Midway-Pacific Highway",
+  "u": "/places.html#spot360",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Miramar Ranch North",
+  "u": "/places.html#spot361",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Mira Mesa",
+  "u": "/places.html#spot362",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Mission Beach",
+  "u": "/places.html#spot363",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Mission Valley",
+  "u": "/places.html#spot364",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Navajo",
+  "u": "/places.html#spot365",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Normal Heights",
+  "u": "/places.html#spot366",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "North City Future Urbanizing Area (NCFUA)",
+  "u": "/places.html#spot367",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "North Park",
+  "u": "/places.html#spot368",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Ocean Beach",
+  "u": "/places.html#spot369",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Old Town San Diego",
+  "u": "/places.html#spot370",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Otay Mesa",
+  "u": "/places.html#spot371",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Otay Mesa-Nestor",
+  "u": "/places.html#spot372",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Pacific Beach",
+  "u": "/places.html#spot373",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Pacific Highlands Ranch",
+  "u": "/places.html#spot374",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Peninsula",
+  "u": "/places.html#spot375",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Rancho Bernardo",
+  "u": "/places.html#spot376",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Rancho Encantada",
+  "u": "/places.html#spot377",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Rancho Penasquitos",
+  "u": "/places.html#spot378",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Sabre Springs",
+  "u": "/places.html#spot379",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "San Pasqual Valley",
+  "u": "/places.html#spot380",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "San Ysidro",
+  "u": "/places.html#spot381",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Scripps Miramar Ranch",
+  "u": "/places.html#spot382",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Serra Mesa",
+  "u": "/places.html#spot383",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Skyline/Paradise Hills",
+  "u": "/places.html#spot384",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Southeastern San Diego",
+  "u": "/places.html#spot385",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Tierrasanta",
+  "u": "/places.html#spot386",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Tijuana River Valley",
+  "u": "/places.html#spot387",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Torrey Highlands",
+  "u": "/places.html#spot388",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Torrey Hills",
+  "u": "/places.html#spot389",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Torrey Pines",
+  "u": "/places.html#spot390",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "University",
+  "u": "/places.html#spot391",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Uptown",
+  "u": "/places.html#spot392",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Via de la Valle",
+  "u": "/places.html#spot393",
+  "d": "Community · ",
+  "c": "neighborhood",
+  "daily": true
+ },
+ {
+  "t": "Belmont Park",
+  "u": "/places.html#spot394",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Bird Rock Coffee Roasters",
+  "u": "/places.html#spot395",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Civico 1845",
+  "u": "/places.html#spot396",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Coronado Ferry",
+  "u": "/places.html#spot397",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Craft & Commerce",
+  "u": "/places.html#spot398",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "El Zarape",
+  "u": "/places.html#spot399",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Extraordinary Desserts",
+  "u": "/places.html#spot400",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Filippi's Pizza Grotto",
+  "u": "/places.html#spot401",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "George's at the Cove",
+  "u": "/places.html#spot402",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Horton Grand Hotel",
+  "u": "/places.html#spot403",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Hotel del Coronado",
+  "u": "/places.html#spot404",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Influx Café",
+  "u": "/places.html#spot405",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Ironside Fish & Oyster",
+  "u": "/places.html#spot406",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Japanese Friendship Garden",
+  "u": "/places.html#spot407",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "La Jolla Kayak",
+  "u": "/places.html#spot408",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Legoland California",
+  "u": "/places.html#spot409",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Little Italy Mercato",
+  "u": "/places.html#spot410",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Lolita's",
+  "u": "/places.html#spot411",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Los Peñasquitos Canyon Preserve",
+  "u": "/places.html#spot412",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Lucha Libre Gourmet Taco Shop",
+  "u": "/places.html#spot413",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Mike Hess Brewing",
+  "u": "/places.html#spot414",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Mission Bay Aquatic Center",
+  "u": "/places.html#spot415",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Mission Bay Park",
+  "u": "/places.html#spot416",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Mission Trails Regional Park",
+  "u": "/places.html#spot417",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "North Park Observatory",
+  "u": "/places.html#spot418",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Pannikin Coffee & Tea",
+  "u": "/places.html#spot419",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Pappalecco",
+  "u": "/places.html#spot420",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Pendry San Diego",
+  "u": "/places.html#spot421",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Piazza della Famiglia",
+  "u": "/places.html#spot422",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Pizza Port",
+  "u": "/places.html#spot423",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "San Diego Central Library",
+  "u": "/places.html#spot424",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "San Diego Natural History Museum",
+  "u": "/places.html#spot425",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "San Diego Safari Park",
+  "u": "/places.html#spot426",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "San Diego Zoo",
+  "u": "/places.html#spot427",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Scripps Institution of Oceanography",
+  "u": "/places.html#spot428",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Societe Brewing",
+  "u": "/places.html#spot429",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Spreckels Organ Pavilion",
+  "u": "/places.html#spot430",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "The Grass Skirt",
+  "u": "/places.html#spot431",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "The Music Box",
+  "u": "/places.html#spot432",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "The Nolen",
+  "u": "/places.html#spot433",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "The Pearl Hotel",
+  "u": "/places.html#spot434",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "The Whistlestop",
+  "u": "/places.html#spot435",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Torrey Pines Gliderport",
+  "u": "/places.html#spot436",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Vin de Syrah",
+  "u": "/places.html#spot437",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "Waterfront Bar and Grill",
+  "u": "/places.html#spot438",
+  "d": "From the guidebook · ",
+  "c": "venue",
+  "daily": true
+ },
+ {
+  "t": "San Diego directory",
+  "u": "/places.html",
+  "d": "Search city resources, local destinations and historical records. A listing does not guarantee public access. Check the linked source for current hours.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Where to meet a group at the Shores",
+  "u": "/field.html#tip1",
+  "d": "La Jolla Shores · Send the exact park entrance and a second meeting time. A beach name alone leaves you with a long shoreline full of identical umbrellas.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Why the name can mislead",
+  "u": "/field.html#tip2",
+  "d": "Children's Pool · Children’s Pool is a wildlife viewing stop. Check seasonal access notices before setting out and choose another beach for a family swim.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "What to bring to Windansea",
+  "u": "/field.html#tip3",
+  "d": "Windansea Beach · Think small camera bag and a towel for sitting. The rocky edge makes a different afternoon from a wide sandy beach with a volleyball net.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Picking a side of Mission Bay",
+  "u": "/field.html#tip4",
+  "d": "Mission Bay Beaches · Decide whether you want playgrounds, bikes or a quiet picnic before navigating. The drive around the bay can take longer than the activity.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Meet at the south end",
+  "u": "/field.html#tip5",
+  "d": "South Mission Beach · Use the jetty end of Mission Beach as your reference when arranging a walk. A meeting near Belmont Park puts you farther north.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Ocean Beach with a dog",
+  "u": "/field.html#tip6",
+  "d": "Ocean Beach · Check the city’s boundary for the designated dog beach. Make your picnic plan separately from the off-leash visit.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A pier as a landmark",
+  "u": "/field.html#tip7",
+  "d": "Pacific Beach · Use the entrance to Crystal Pier for directions even when the deck is closed. A northbound walk keeps the water on your left.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "The boardwalk on wheels",
+  "u": "/field.html#tip8",
+  "d": "Mission Beach · Start early enough to avoid the busiest foot traffic. Return rented gear before crossing over to the bay for lunch.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Watching wildlife without a crowd",
+  "u": "/field.html#tip9",
+  "d": "La Jolla Cove · Stay on the public path, use a zoom lens and leave space between animals and the water. Short visits work well when the lawn gets busy.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A quieter Pacific Beach walk",
+  "u": "/field.html#tip10",
+  "d": "North Pacific Beach · Start at the bluff and inspect the beach access before carrying your whole setup down. Choose a bench view if the return stairs look unappealing.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A reflection photo without a tripod",
+  "u": "/field.html#tip11",
+  "d": "Balboa Park Botanical Building & Gardens · Begin across the lily pond. Align the roof with its reflection, then step sideways until passing visitors clear the middle of the frame.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "An aquarium visit with a question",
+  "u": "/field.html#tip12",
+  "d": "Birch Aquarium at Scripps · Ask everyone to pick an animal that looks like its surroundings. Compare observations outside before anyone looks at their camera roll.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A lighthouse or a tide pool?",
+  "u": "/field.html#tip13",
+  "d": "Cabrillo National Monument · Read the park notices and tide window first. A lighthouse outing still works on a day when a shore visit doesn’t.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Surf history on a flat day",
+  "u": "/field.html#tip14",
+  "d": "California Surf Museum · Start with board shapes rather than famous names. See how a change in length or material might change a turn, then look at boards down by the water.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Read the walls before going inside",
+  "u": "/field.html#tip15",
+  "d": "Chicano Park Museum and Cultural Center · Choose one detail under the bridge to investigate at the museum. A name, date or symbol makes a better starting point than trying to absorb every mural.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A convention-free comics day",
+  "u": "/field.html#tip16",
+  "d": "Comic-Con Museum · Check the museum’s current exhibition before choosing a date. Pair it with a library stop and let the kids build their own reading list.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "What changed on the island?",
+  "u": "/field.html#tip17",
+  "d": "Coronado Historical Association · Look up an older street view before walking Orange Avenue. Match a roofline or corner to the present-day block.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A one-ride outing",
+  "u": "/field.html#tip18",
+  "d": "Dorothea Laub Balboa Park Carousel · Check the carousel’s operating calendar separately from the museums. Keep small children close enough to choose their favorite animal before lining up.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "School before the modern beach town",
+  "u": "/field.html#tip19",
+  "d": "Encinitas Historical Society and the 1883 Schoolhouse · The 1883 schoolhouse offers a different starting point for Encinitas history. Look at its scale against the current downtown blocks.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "When one exhibit is enough",
+  "u": "/field.html#tip20",
+  "d": "Fleet Science Center · Let each child choose a single experiment to repeat with one change. Check film times separately before promising a second activity.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A Gaslamp walk in daylight",
+  "u": "/field.html#tip21",
+  "d": "Gaslamp Museum at the Davis-Horton House · Start with the Davis-Horton House and look above the restaurants for older building details. Save the nightlife streets for another visit.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Before heading to the gem museum",
+  "u": "/field.html#tip22",
+  "d": "GIA (Gemological Institute of America) Museum · Check visitor registration and identification requirements before driving to Carlsbad. Keep a village walk ready if no visit is available.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A garden that rewards a slow walk",
+  "u": "/field.html#tip23",
+  "d": "Japanese Friendship Garden and Museum · Begin with the upper paths and identify the return route before heading lower. Ask about step-free options if the slope matters.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A hill above Old Town",
+  "u": "/field.html#tip24",
+  "d": "Junípero Serra Museum · Check the museum opening days before going up to Presidio Park. Use the viewpoint to place the old settlement in relation to the river.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A rail-themed La Mesa afternoon",
+  "u": "/field.html#tip25",
+  "d": "La Mesa Depot Museum · Pair a depot visit with a modern trolley ride. Check the museum’s opening window separately from the train schedule.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A wildlife outing by the bay",
+  "u": "/field.html#tip26",
+  "d": "Living Coast Discovery Center · Check how visitors reach the center from the parking area. Leave time for the transfer before any scheduled animal program.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Choose one ship",
+  "u": "/field.html#tip27",
+  "d": "Maritime Museum of San Diego · Start with the vessel that interests you most. Ask which decks are accessible before committing to ladders and tight passages.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A house tour with a garden backup",
+  "u": "/field.html#tip28",
+  "d": "Marston House Museum and Gardens · Check tour availability before arriving at the edge of Balboa Park. Carry a notebook for the details you would borrow for a smaller garden.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Start with an ordinary object",
+  "u": "/field.html#tip29",
+  "d": "Mingei International Museum · Look for a handmade version of something you use every morning. Follow the material and the maker before reading the rest of the label.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Look twice at the small stuff",
+  "u": "/field.html#tip30",
+  "d": "Miniature Engineering Craftsmanship Museum · Find a machine part you recognize at full scale. Work out how it could have been made before reading the exhibit description.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "An art stop above the water",
+  "u": "/field.html#tip31",
+  "d": "Museum of Contemporary Art San Diego (La Jolla) · Alternate a gallery with a view outside. Pick a color from the coast and see how many times it reappears indoors.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A music museum for mixed ages",
+  "u": "/field.html#tip32",
+  "d": "Museum of Making Music · Have each generation choose an instrument it remembers hearing first. Check the event calendar before assuming there will be a performance.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A photography challenge",
+  "u": "/field.html#tip33",
+  "d": "Museum of Photographic Arts at The San Diego Museum of Art · Choose one photograph and write down where the photographer must have stood. Try that framing on the Prado after the visit.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A different Liberty Station stop",
+  "u": "/field.html#tip34",
+  "d": "New Americans Museum · Use the exhibition calendar to plan an indoor hour around lunch. Bring one family migration story to compare over coffee.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A gallery day in Oceanside",
+  "u": "/field.html#tip35",
+  "d": "Oceanside Museum of Art (OMA) · Begin with current exhibitions, then give yourself a separate walk toward the coast. Check admission and train times before choosing the order.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Old Town for map readers",
+  "u": "/field.html#tip36",
+  "d": "Old Town San Diego State Historic Park · Start with the state park map. Compare the early plaza grid with the trolley station and trace how travelers approach the district today.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Two stops for a school project",
+  "u": "/field.html#tip37",
+  "d": "City Heights/Weingart Library · Start at the branch for background reading. Then take a notebook into the nearby public space and sketch how people use it.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A short stop on Adams",
+  "u": "/field.html#tip38",
+  "d": "Kensington-Normal Heights Library · Check branch hours before a walk under the Kensington sign. Keep the library visit first if you have books to collect.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A La Jolla break away from the cove",
+  "u": "/field.html#tip39",
+  "d": "La Jolla/Riford Library · Use the branch calendar to give a beach afternoon an indoor anchor. Check parking signs again when changing blocks.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Follow up on a mural",
+  "u": "/field.html#tip40",
+  "d": "Logan Heights Library · Bring a name from Chicano Park to the Logan Heights branch and ask for local history resources. A photograph of the lettering helps.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A family reading exchange",
+  "u": "/field.html#tip41",
+  "d": "Mira Mesa Library · Have everyone pick a title for someone else. Set a meeting spot inside the branch and read the first page together before checkout.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Finding the right branch",
+  "u": "/field.html#tip42",
+  "d": "Mission Hills-Hillcrest/Knox Library · The Mission Hills and Hillcrest names share a Knox branch listing. Use the official address before arranging a book pickup.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A North Park reading walk",
+  "u": "/field.html#tip43",
+  "d": "North Park Library · Choose a book at the branch, then scout a spot for a chapter on the way back toward University Avenue.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Two University libraries",
+  "u": "/field.html#tip44",
+  "d": "North University Community Library · Check whether the hold says North University or University Community. The similar names mean different pickup locations.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A Pacific Beach weather backup",
+  "u": "/field.html#tip45",
+  "d": "Pacific Beach/Taylor Library · Look for a scheduled activity before walking to the water. Leave wet gear out of the library and keep a dry change of clothes.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A Point Loma history stop",
+  "u": "/field.html#tip46",
+  "d": "Point Loma/Hervey Library · Before heading to Cabrillo, ask for an older harbor map. Compare the channel with what you can see from the monument.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A Governor Drive errand",
+  "u": "/field.html#tip47",
+  "d": "University Community Library · Combine library returns with a park visit. Check this branch’s calendar independently of North University.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Choosing a pool session",
+  "u": "/field.html#tip48",
+  "d": "Clairemont Pool · Look for recreational swimming on the Clairemont schedule. A lap swim block won’t necessarily give children space to play.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Swimming in Mira Mesa",
+  "u": "/field.html#tip49",
+  "d": "Mira Mesa Aquatic Complex · Check the dates at the top of the posted timetable. Seasonal schedules can change even when the address stays the same.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "A Tierrasanta swim plan",
+  "u": "/field.html#tip50",
+  "d": "Tierrasanta Community Pool · Check the difference between lesson registration and drop-in swim hours. Pick the session first and build lunch around it.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "San Diego field notes",
+  "u": "/field.html",
+  "d": "Fifty small decisions that make a local outing easier. Search for a destination or choose a category.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "50 First Dates at Rooftop Cinema Club",
+  "u": "/calendar.html",
+  "d": "Porto Vista Hotel & Suites · Wed, Dec 30",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Ocean Beach Farmers' Market",
+  "u": "/calendar.html",
+  "d": "Ocean Beach Farmers Market · Wed, Dec 30",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Tinsel & Martinis Pop Up Bar",
+  "u": "/calendar.html",
+  "d": "Hilton San Diego Gaslamp Quarter · Wed, Dec 30",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Wednesday Night Backgammon Tournament",
+  "u": "/calendar.html",
+  "d": "Embassy Suites · Wed, Dec 30",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "David Shyde",
+  "u": "/calendar.html",
+  "d": "L'Auberge Del Mar · Wed, Dec 30",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Winter Wonderland",
+  "u": "/calendar.html",
+  "d": "Fairmont Grand Del Mar · Wed, Dec 30",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Dave Schulz",
+  "u": "/calendar.html",
+  "d": "Galpão Gaucho Brazilian Steakhouse · Wed, Dec 30",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Richard Galiguis",
+  "u": "/calendar.html",
+  "d": "Estancia La Jolla Hotel and Spa · Wed, Dec 30",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Free Downtown Drone Light Show Celebrating Over 250 Years of Immigrants",
+  "u": "/calendar.html",
+  "d": "Embarcadero Marina Park North · Wed, Dec 30",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Celeste Barbier",
+  "u": "/calendar.html",
+  "d": "Nick & G’s · Wed, Dec 30",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Knockaround Sunglasses Run Club",
+  "u": "/calendar.html",
+  "d": "Stone Brewing Liberty Station · Wed, Dec 30",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "VXN Dance Fitness",
+  "u": "/calendar.html",
+  "d": "Play Studios · Wed, Dec 30",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Le Petit Chef",
+  "u": "/calendar.html",
+  "d": "Hilton San Diego Gaslamp Quarter · Wed, Dec 30",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Trivia Night",
+  "u": "/calendar.html",
+  "d": "Kairoa Brewing Company · Wed, Dec 30",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Belly Dance Fundamentals: Level 1",
+  "u": "/calendar.html",
+  "d": "Dorothea Laub Dance Place Studio · Wed, Dec 30",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Love & Basketball at Rooftop Cinema Club",
+  "u": "/calendar.html",
+  "d": "Porto Vista Hotel & Suites · Wed, Dec 30",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "San Diego Gulls Home Game",
+  "u": "/calendar.html",
+  "d": "Pechanga Arena San Diego · Wed, Dec 30",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Steel Pulse",
+  "u": "/calendar.html",
+  "d": "Belly Up Tavern · Wed, Dec 30",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Signal",
+  "u": "/calendar.html",
+  "d": "Mix · Wed, Dec 30",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Elf The Musical",
+  "u": "/calendar.html",
+  "d": "San Diego Civic Theatre · Wed, Dec 30",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Gilbert Castellanos: Young Lions",
+  "u": "/calendar.html",
+  "d": "Panama 66 · Wed, Dec 30",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Jazz Jam",
+  "u": "/calendar.html",
+  "d": "Jazzy Wishbone · Wed, Dec 30",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "The McCharmlys and Thee Heart Tones",
+  "u": "/calendar.html",
+  "d": "Soda Bar · Wed, Dec 30",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "The Rightovers and Magical Animals",
+  "u": "/calendar.html",
+  "d": "Casbah · Wed, Dec 30",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Open Mic Night",
+  "u": "/calendar.html",
+  "d": "Pour House · Wed, Dec 30",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Open Mic & Jam",
+  "u": "/calendar.html",
+  "d": "North Bar Sports and Spirits · Wed, Dec 30",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Gilbert Castellanos Jazz Jam",
+  "u": "/calendar.html",
+  "d": "Panama 66 · Wed, Dec 30",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Sinners at Rooftop Cinema Club",
+  "u": "/calendar.html",
+  "d": "Porto Vista Hotel & Suites · Wed, Dec 30",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Noon Year's Eve",
+  "u": "/calendar.html",
+  "d": "San Diego Children's Discovery Museum · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Body Worlds: The Anatomy of Happiness",
+  "u": "/calendar.html",
+  "d": "Del Mar Fairgrounds · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Glow Big Noon Year",
+  "u": "/calendar.html",
+  "d": "AleSmith Brewing Company · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "San Diego International Auto Show",
+  "u": "/calendar.html",
+  "d": "San Diego Convention Center · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Kids' New Year's Eve",
+  "u": "/calendar.html",
+  "d": "Legoland California · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Shelter Island Walk and Talk",
+  "u": "/calendar.html",
+  "d": "Bali Hai · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Fiesta of Lights",
+  "u": "/calendar.html",
+  "d": "Fiesta de Reyes · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "2026 Cannon Biennial Exhibition",
+  "u": "/calendar.html",
+  "d": "Carlsbad City Library · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Dr. Seuss’s How the Grinch Stole Christmas",
+  "u": "/calendar.html",
+  "d": "Old Globe - Donald & Darlene Shiley Stage · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Yo Ho Ho-liday Tavern Pop-Up",
+  "u": "/calendar.html",
+  "d": "LandShark Bar & Grill · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Chula Vista Winter Magic",
+  "u": "/calendar.html",
+  "d": "Otay Ranch Town Center · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "New Year’s Eve & Day",
+  "u": "/calendar.html",
+  "d": "Roman Wolves · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "31 Days of Chalet Chic",
+  "u": "/calendar.html",
+  "d": "Rooftop Bar · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "The Last Sunset of 2026",
+  "u": "/calendar.html",
+  "d": "Rooftop Bar · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Aztecs vs. Life Pacific",
+  "u": "/calendar.html",
+  "d": "Viejas Arena · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Linda Vista Farmers' Market",
+  "u": "/calendar.html",
+  "d": "Linda Vista Plaza Shopping Center · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "San Diego New Year’s Eve Signature Early Buffet Dinner",
+  "u": "/calendar.html",
+  "d": "City Cruises · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Jungle Bells",
+  "u": "/calendar.html",
+  "d": "San Diego Zoo · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Proper NYE",
+  "u": "/calendar.html",
+  "d": "Petco Park · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "The Lakeside Farmers Market",
+  "u": "/calendar.html",
+  "d": "Equine Event Services · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "North Park Thursday Market",
+  "u": "/calendar.html",
+  "d": "2900 North Park Way from 30th St to Granada Ave · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Aries Moon 2027 Rising New Year’s Eve at Aries",
+  "u": "/calendar.html",
+  "d": "Aries Rooftop Restaurant & Lounge Hotel La Jolla · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Sunset Market",
+  "u": "/calendar.html",
+  "d": "Tremont and Pier View Way · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Après Beach Club: Firepit Cabana",
+  "u": "/calendar.html",
+  "d": "Mission Bay Resort · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "New Year’s Eve Dinner",
+  "u": "/calendar.html",
+  "d": "Dockside 1953 · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "New Years Eve Dinner",
+  "u": "/calendar.html",
+  "d": "A.R. Valentien · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "New Year's Eve Dinner",
+  "u": "/calendar.html",
+  "d": "Rumorosa · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "New Year's Eve",
+  "u": "/calendar.html",
+  "d": "Piper · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "New Year's Eve Prix Fixe Dinner",
+  "u": "/calendar.html",
+  "d": "Vineyard Rose Restaurant · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "New Year's Eve Balloon Drop",
+  "u": "/calendar.html",
+  "d": "Landing · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "New Years Eve",
+  "u": "/calendar.html",
+  "d": "Top of the Hyatt · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "New Year’s Eve",
+  "u": "/calendar.html",
+  "d": "Amaya · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "New Year's Eve Fireworks",
+  "u": "/calendar.html",
+  "d": "SeaWorld · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Open Mic",
+  "u": "/calendar.html",
+  "d": "Aztec Brewing Company · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Santana Soul Band",
+  "u": "/calendar.html",
+  "d": "Aquarius Bar & Grille · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "When Harry Met Sally at Rooftop Cinema Club",
+  "u": "/calendar.html",
+  "d": "Porto Vista Hotel & Suites · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "San Diego Clippers vs. Austin",
+  "u": "/calendar.html",
+  "d": "Frontwave Arena · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Alternative New Year’s Eve",
+  "u": "/calendar.html",
+  "d": "Kadampa Meditation Center San Diego · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Cornhole Tournament",
+  "u": "/calendar.html",
+  "d": "BNS Brewing & Distilling · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Moonlight & Midnight New Year's Eve Celebration Cruise",
+  "u": "/calendar.html",
+  "d": "Flagship Cruises & Events · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "New Year's Eve Sparkling Soirée",
+  "u": "/calendar.html",
+  "d": "Park Hyatt Aviara Resort · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Pablo Francisco",
+  "u": "/calendar.html",
+  "d": "American Comedy Company · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Weekly Themed Trivia",
+  "u": "/calendar.html",
+  "d": "Pali Wine Co. Hillcrest · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Thinkers or Stinkers Trivia",
+  "u": "/calendar.html",
+  "d": "Barlando · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Tribal Seeds and Dubbest",
+  "u": "/calendar.html",
+  "d": "Sound · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "The Floozies",
+  "u": "/calendar.html",
+  "d": "Belly Up Tavern · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Karaoke Night",
+  "u": "/calendar.html",
+  "d": "710 Beach Club · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Timmy Trumpet",
+  "u": "/calendar.html",
+  "d": "Nova SD · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "NYE Contra Dance",
+  "u": "/calendar.html",
+  "d": "East County Community Center · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "FNGRSCRSSD After Dark",
+  "u": "/calendar.html",
+  "d": "Music Box · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "A Magical New Year's Eve",
+  "u": "/calendar.html",
+  "d": "Bock Bar · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Smooth Sailing Society's Yacht Rock NYE",
+  "u": "/calendar.html",
+  "d": "Julep Venue · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Classic Rock Band New Year's",
+  "u": "/calendar.html",
+  "d": "Ringer's Cocktail Lounge · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "New Year's Eve 2027",
+  "u": "/calendar.html",
+  "d": "Shiraz Restaurant · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Karaoke",
+  "u": "/calendar.html",
+  "d": "Full Circle Saloon · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Comedy Night",
+  "u": "/calendar.html",
+  "d": "Mix · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Starcrawler and Plague Vendor",
+  "u": "/calendar.html",
+  "d": "Casbah · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "New Year’s Eve Spectacular",
+  "u": "/calendar.html",
+  "d": "National Comedy Theatre · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "DJ Camilo Quiñones",
+  "u": "/calendar.html",
+  "d": "Sheraton San Diego Hotel and Marina · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Chalet Chic New Year’s Eve",
+  "u": "/calendar.html",
+  "d": "Rooftop Bar · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "New Year's Eve: Disco Inferno 2027",
+  "u": "/calendar.html",
+  "d": "AKA · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Midnight Jungle 2027 Unleashed: New Year's Eve",
+  "u": "/calendar.html",
+  "d": "Zama San Diego · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Midnight at The Quin",
+  "u": "/calendar.html",
+  "d": "Quin · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "NYE Party",
+  "u": "/calendar.html",
+  "d": "Cordova Bar · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "New Year’s Eve in the Lobby Lounge",
+  "u": "/calendar.html",
+  "d": "Fairmont Grand Del Mar · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "New Year's Eve Yacht Party",
+  "u": "/calendar.html",
+  "d": "Sheraton San Diego Hotel and Marina · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Midnight in the Vines: New Year's Eve Celebration",
+  "u": "/calendar.html",
+  "d": "South Coast Winery Resort & Spa · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Karaoke Thursday",
+  "u": "/calendar.html",
+  "d": "Mix · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "New Year's Day Brunch",
+  "u": "/calendar.html",
+  "d": "Rumorosa · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Polar Bear Plunge & Potluck",
+  "u": "/calendar.html",
+  "d": "Kellogg Park · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "First Day Hike",
+  "u": "/calendar.html",
+  "d": "Cuyamaca Rancho State Park · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Recovery Brunch",
+  "u": "/calendar.html",
+  "d": "Firehouse American Eatery and Lounge · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Concert Celebrating 112th Birthday of the Spreckels Organ",
+  "u": "/calendar.html",
+  "d": "Spreckels Organ Pavilion · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Salute to Vienna New Year's Concert",
+  "u": "/calendar.html",
+  "d": "Jacobs Music Center · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Ocean Connectors Birding & Brews: Happy Hour Edition",
+  "u": "/calendar.html",
+  "d": "Novo Brazil Brewing · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "La Mesa Village Farmers Market",
+  "u": "/calendar.html",
+  "d": "La Mesa Blvd between Palm Ave. and 4th St. · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Rancho Peñasquitos Farmers Market",
+  "u": "/calendar.html",
+  "d": "Radiant Life Church · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Israel Maldonado",
+  "u": "/calendar.html",
+  "d": "Marzul · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "New Year's Day Joint Hash Run",
+  "u": "/calendar.html",
+  "d": "Mount Helix Park · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Architectural Inspiration Art Exhibition Opening Reception",
+  "u": "/calendar.html",
+  "d": "San Diego Watercolor Society · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Geoff Nigl",
+  "u": "/calendar.html",
+  "d": "Galpão Gaucho Brazilian Steakhouse · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Keni Yarbro",
+  "u": "/calendar.html",
+  "d": "La Valencia Hotel · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "The Heart",
+  "u": "/calendar.html",
+  "d": "Sheraton San Diego Hotel and Marina · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Jolene Cruz",
+  "u": "/calendar.html",
+  "d": "Shake Bar & Lounge · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Kevin Ryan",
+  "u": "/calendar.html",
+  "d": "Barefoot Bar and Grill · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Wolff",
+  "u": "/calendar.html",
+  "d": "Misadventure & Co. · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Dune: Part Three in IMAX®",
+  "u": "/calendar.html",
+  "d": "Fleet Science Center · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Weather Class",
+  "u": "/calendar.html",
+  "d": "Southwestern Yacht Club · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Kat Hall",
+  "u": "/calendar.html",
+  "d": "Union Kitchen & Tap Encinitas · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Ricky, Blue Park Suites, Desire4, Night Swim",
+  "u": "/calendar.html",
+  "d": "Banshee Bar · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "No Duh and Fooz Fighters",
+  "u": "/calendar.html",
+  "d": "Belly Up Tavern · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Puro Feeling",
+  "u": "/calendar.html",
+  "d": "Fairmont Grand Del Mar · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "DJ Dance Music",
+  "u": "/calendar.html",
+  "d": "North Bar Sports and Spirits · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Still Spinning: New Year's Day",
+  "u": "/calendar.html",
+  "d": "AKA · Fri, Jan 1",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Polar Plunge & Six-Mile Beach Ruck",
+  "u": "/calendar.html",
+  "d": "South Mission Beach Sports Park · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Vista Farmer's Market",
+  "u": "/calendar.html",
+  "d": "North County Courthouse · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Little Italy Mercato",
+  "u": "/calendar.html",
+  "d": "Piazza della Famiglia · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Canyoneer Hike: Mine Wash",
+  "u": "/calendar.html",
+  "d": "Anza-Borrego Desert State Park · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Point Loma Farmers Market",
+  "u": "/calendar.html",
+  "d": "Liberty Station Parking Lot E · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Sweet Salsa Mornings: Dancing, Tea & Biscuits",
+  "u": "/calendar.html",
+  "d": "Studio K Dance and Fitness · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Ocean Connectors Wildin' Mission Bay Kayak Eco Tour",
+  "u": "/calendar.html",
+  "d": "Paradise Point Resort and Spa · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "City Heights Farmers Market",
+  "u": "/calendar.html",
+  "d": "City Heights Farmers Market · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Cardiff Farmers Market",
+  "u": "/calendar.html",
+  "d": "MiraCosta College San Elijo Campus · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Jonny Tarr",
+  "u": "/calendar.html",
+  "d": "Gravity Heights · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Winter Reading Challenge Kickoff",
+  "u": "/calendar.html",
+  "d": "Pacific Highlands Ranch Library · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Blaise Guld",
+  "u": "/calendar.html",
+  "d": "Covewood Restaurant · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "TJ Moss",
+  "u": "/calendar.html",
+  "d": "La Valencia Hotel · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Sweetwater Safari Hike",
+  "u": "/calendar.html",
+  "d": "Living Coast Discovery Center · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "The Gaslamp Artisan Market",
+  "u": "/calendar.html",
+  "d": "Fifth Ave from Island Ave to J St. and Island Ave from Fourth Ave to Fifth Ave · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "16th Annual Art-A-Thon",
+  "u": "/calendar.html",
+  "d": "ArtHatch · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Vision Board Workshop",
+  "u": "/calendar.html",
+  "d": "Daydreamers Landing · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Free Movie: The Discreet Charm of the Bourgeoisie",
+  "u": "/calendar.html",
+  "d": "College-Rolando Library · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Live Music Saturdays",
+  "u": "/calendar.html",
+  "d": "Stone Brewing Tap Room - Kettner · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Pablo Cantua",
+  "u": "/calendar.html",
+  "d": "Marzul · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Wide and High",
+  "u": "/calendar.html",
+  "d": "Mix · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Clay Colton",
+  "u": "/calendar.html",
+  "d": "Rancho Valencia · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Jason Graham",
+  "u": "/calendar.html",
+  "d": "Sheraton San Diego Hotel and Marina · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Mike Myrdal",
+  "u": "/calendar.html",
+  "d": "Estancia La Jolla Hotel and Spa · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Bone Thugs-N-Harmony",
+  "u": "/calendar.html",
+  "d": "Observatory North Park · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Christmas at The Guild",
+  "u": "/calendar.html",
+  "d": "Guild Hotel · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Ryan Hiller",
+  "u": "/calendar.html",
+  "d": "Union Kitchen & Tap Encinitas · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Bret Ernst",
+  "u": "/calendar.html",
+  "d": "Comedy Store · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "All Hands On Deck Improv Show",
+  "u": "/calendar.html",
+  "d": "Mockingbird Improv · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Desperado: Tribute To The Eagles",
+  "u": "/calendar.html",
+  "d": "Belly Up Tavern · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Total Distortion, Lioneer, Morning View",
+  "u": "/calendar.html",
+  "d": "Holding Company · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Crimewave",
+  "u": "/calendar.html",
+  "d": "Soda Bar · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "The Comedy Feud",
+  "u": "/calendar.html",
+  "d": "Mic Drop Comedy · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Improv VS Standup",
+  "u": "/calendar.html",
+  "d": "Mockingbird Improv · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "NGHTMRE",
+  "u": "/calendar.html",
+  "d": "Nova SD · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Til Death Do We Disco: New Year's Weekend",
+  "u": "/calendar.html",
+  "d": "AKA · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Free Lake Tahoe & Truckee Business Workshop",
+  "u": "/calendar.html",
+  "d": "Online Internet Events · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Hollywood Canyon Nature Hike",
+  "u": "/calendar.html",
+  "d": "Hollywood Canyon trailhead at corner of Columbine and Olive in City Heights · Sun, Jan 3",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Third Ave Certified Farmers' Market and Asian Bazaar",
+  "u": "/calendar.html",
+  "d": "400 block of Third Avenue, downtown · Sun, Jan 3",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "La Jolla Open Aire Market",
+  "u": "/calendar.html",
+  "d": "La Jolla Open Aire Market · Sun, Jan 3",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Rancho Santa Fe Farmers' Market",
+  "u": "/calendar.html",
+  "d": "Del Rayo Village · Sun, Jan 3",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Tyler F. Simmons",
+  "u": "/calendar.html",
+  "d": "Four Seasons Residence Club Aviara · Sun, Jan 3",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Leucadia Farmer's Market",
+  "u": "/calendar.html",
+  "d": "Oak Crest Middle School · Sun, Jan 3",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Football Sunday Family Pass",
+  "u": "/calendar.html",
+  "d": "Hyatt Regency Mission Bay Spa and Marina · Sun, Jan 3",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Adam J. Eros",
+  "u": "/calendar.html",
+  "d": "Fairmont Grand Del Mar · Sun, Jan 3",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "First Sunday Open Mic Poetry",
+  "u": "/calendar.html",
+  "d": "Escondido Arts Partnership Escondido Municipal Gallery · Sun, Jan 3",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Bible Study",
+  "u": "/calendar.html",
+  "d": "Daydreamers Landing · Sun, Jan 3",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "San Diego Sockers Home Game",
+  "u": "/calendar.html",
+  "d": "Frontwave Arena · Sun, Jan 3",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Matt Heinecke",
+  "u": "/calendar.html",
+  "d": "Rancho Valencia · Sun, Jan 3",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Cooking Class: Hand Rolled Sushi",
+  "u": "/calendar.html",
+  "d": "Duck Foot Brewing Company · Sun, Jan 3",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Sunday Night Jazz",
+  "u": "/calendar.html",
+  "d": "Tio Leo's · Sun, Jan 3",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Chase Huna",
+  "u": "/calendar.html",
+  "d": "Humphreys Backstage Music Club · Sun, Jan 3",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Paper Moon Jazz Jam",
+  "u": "/calendar.html",
+  "d": "Paper Moon Event Hall · Sun, Jan 3",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Patrick Warburton",
+  "u": "/calendar.html",
+  "d": "Belly Up Tavern · Sun, Jan 3",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "OB-oke Karaoke",
+  "u": "/calendar.html",
+  "d": "Mix · Sun, Jan 3",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Karaoke Sunday",
+  "u": "/calendar.html",
+  "d": "Full Circle Saloon · Sun, Jan 3",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "SmackDown Sunday",
+  "u": "/calendar.html",
+  "d": "Mockingbird Improv · Sun, Jan 3",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Karaoke Sundays",
+  "u": "/calendar.html",
+  "d": "1st Street Bar · Sun, Jan 3",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Sunday Karaoke",
+  "u": "/calendar.html",
+  "d": "North Bar Sports and Spirits · Sun, Jan 3",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Beginner Judeo-Spanish (Beginner Ladino)",
+  "u": "/calendar.html",
+  "d": "Online Internet Events · Mon, Jan 4",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Italian Classes For Kids TK Through 5th Grade",
+  "u": "/calendar.html",
+  "d": "San Dieguito United Methodist Church · Mon, Jan 4",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Freddie Walton",
+  "u": "/calendar.html",
+  "d": "Rancho Valencia · Mon, Jan 4",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Trevor Davis",
+  "u": "/calendar.html",
+  "d": "L'Auberge Del Mar · Mon, Jan 4",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Line Dance Lessons",
+  "u": "/calendar.html",
+  "d": "BNS Brewing & Distilling · Mon, Jan 4",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Line Dancing",
+  "u": "/calendar.html",
+  "d": "AleSmith Brewing Company · Mon, Jan 4",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Writers Round San Diego",
+  "u": "/calendar.html",
+  "d": "Ould Sod · Mon, Jan 4",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "COFFEENEWS",
+  "u": "/calendar.html",
+  "d": "Golden Corpse Theater · Mon, Jan 4",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Adult Improv Classes",
+  "u": "/calendar.html",
+  "d": "National Comedy Theatre · Mon, Jan 4",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Belly Dance Class with Live Drumming",
+  "u": "/calendar.html",
+  "d": "WorldBeat Cultural Center · Mon, Jan 4",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Jane Wiedlin of The Go-Go's: TMI Book Signing",
+  "u": "/calendar.html",
+  "d": "Warwick's Bookstore · Mon, Jan 4",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Auz Fontaine",
+  "u": "/calendar.html",
+  "d": "Soda Bar · Mon, Jan 4",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Industry Night",
+  "u": "/calendar.html",
+  "d": "1st Street Bar · Mon, Jan 4",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Electric Waste Band",
+  "u": "/calendar.html",
+  "d": "Mix · Mon, Jan 4",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Blues Jams",
+  "u": "/calendar.html",
+  "d": "McGuffie's Live · Mon, Jan 4",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Manejando cambios en la comunicación y el comportamiento",
+  "u": "/calendar.html",
+  "d": "San Ysidro Branch Library · Tue, Jan 5",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Pacific Beach Tuesday Certified Farmers' Market",
+  "u": "/calendar.html",
+  "d": "Along Bayard Street, from Garnet to Hornblend · Tue, Jan 5",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "4-Week Drawing the Figure (Live Nude Model)",
+  "u": "/calendar.html",
+  "d": "Woodward Contemporary · Tue, Jan 5",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Mira Mesa Farmers' Market",
+  "u": "/calendar.html",
+  "d": "Mira Mesa High School · Tue, Jan 5",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Coronado Certified Farmers' Market",
+  "u": "/calendar.html",
+  "d": "Ferry Landing Marketplace · Tue, Jan 5",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Artemis: Going Back to the Moon",
+  "u": "/calendar.html",
+  "d": "Pacific Highlands Ranch Library · Tue, Jan 5",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Johnny Martin",
+  "u": "/calendar.html",
+  "d": "L'Auberge Del Mar · Tue, Jan 5",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Ben Benevente",
+  "u": "/calendar.html",
+  "d": "JRDN · Tue, Jan 5",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Dear Future Me: A Writing Class",
+  "u": "/calendar.html",
+  "d": "Daydreamers Landing · Tue, Jan 5",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Belly Dance Classes",
+  "u": "/calendar.html",
+  "d": "Dorothea Laub Dance Place Studio · Tue, Jan 5",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "First Tuesdays with Niko Lovell",
+  "u": "/calendar.html",
+  "d": "Jazz Lounge · Tue, Jan 5",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Darby Kane: Don't Blame the Wife Book Launch",
+  "u": "/calendar.html",
+  "d": "Coronado Library · Tue, Jan 5",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Oceanside Shock Home Game",
+  "u": "/calendar.html",
+  "d": "Frontwave Arena · Tue, Jan 5",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Blue's Berry Jam",
+  "u": "/calendar.html",
+  "d": "Camel's Bar & Grill · Tue, Jan 5",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Tuesday Country Line Dance Night",
+  "u": "/calendar.html",
+  "d": "Chopscape Axe Throwing · Tue, Jan 5",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "12 Rods",
+  "u": "/calendar.html",
+  "d": "Soda Bar · Tue, Jan 5",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Deaf Club and SUNBENDR",
+  "u": "/calendar.html",
+  "d": "Casbah · Tue, Jan 5",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Gaslamp Comedy Open Mic & Happy Hour",
+  "u": "/calendar.html",
+  "d": "American Comedy Company · Tue, Jan 5",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Trivia Tuesday",
+  "u": "/calendar.html",
+  "d": "Sycamore Den · Tue, Jan 5",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Tuesday Karaoke",
+  "u": "/calendar.html",
+  "d": "North Bar Sports and Spirits · Tue, Jan 5",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Ocean Connectors Birding & Brews: Breakfast Edition",
+  "u": "/calendar.html",
+  "d": "Trident Coffee · Wed, Jan 6",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Serra Mesa Farmers Market",
+  "u": "/calendar.html",
+  "d": "3333 Sandrock Road, Serra Mesa · Wed, Jan 6",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Jenn Takahashi",
+  "u": "/calendar.html",
+  "d": "Rancho Valencia · Wed, Jan 6",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "San Diego FolkFest",
+  "u": "/calendar.html",
+  "d": "Belly Up Tavern · Wed, Jan 6",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Open Oscillator #61",
+  "u": "/calendar.html",
+  "d": "Casbah · Wed, Jan 6",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Perennial",
+  "u": "/calendar.html",
+  "d": "Banshee Bar · Wed, Jan 6",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Roast Battle",
+  "u": "/calendar.html",
+  "d": "Comedy Store · Wed, Jan 6",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Vineland Place",
+  "u": "/calendar.html",
+  "d": "North Coast Repertory Theatre · Wed, Jan 6",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Wyatt Earp Exhibit",
+  "u": "/calendar.html",
+  "d": "Gaslamp Museum at the Davis-Horton House · Thu, Jan 7",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Christian Taylor",
+  "u": "/calendar.html",
+  "d": "Rancho Valencia · Thu, Jan 7",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Mikan",
+  "u": "/calendar.html",
+  "d": "Galpão Gaucho Brazilian Steakhouse · Thu, Jan 7",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Alzheimer's Association: Building Brain-Healthy Habits",
+  "u": "/calendar.html",
+  "d": "Online Internet Events · Thu, Jan 7",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Skiimo, Fieldrush, Yujin13",
+  "u": "/calendar.html",
+  "d": "Banshee Bar · Thu, Jan 7",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Mustard Plug",
+  "u": "/calendar.html",
+  "d": "Holding Company · Thu, Jan 7",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Steve Trevino (21+ Event)",
+  "u": "/calendar.html",
+  "d": "Comedy Store · Thu, Jan 7",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Godspell",
+  "u": "/calendar.html",
+  "d": "Lamb's Players Theatre · Thu, Jan 7",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Swirlies and Seko",
+  "u": "/calendar.html",
+  "d": "Casbah · Thu, Jan 7",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "The Staples and Cassie B",
+  "u": "/calendar.html",
+  "d": "Belly Up Tavern · Thu, Jan 7",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Dan Kelly (Fortunate Youth)",
+  "u": "/calendar.html",
+  "d": "Soda Bar · Thu, Jan 7",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Band Argument and Blair Gun",
+  "u": "/calendar.html",
+  "d": "Music Box · Thu, Jan 7",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Laub Music",
+  "u": "/calendar.html",
+  "d": "McGuffie's Live · Thu, Jan 7",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Steve Byrne",
+  "u": "/calendar.html",
+  "d": "American Comedy Company · Thu, Jan 7",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "The Techno Jungle",
+  "u": "/calendar.html",
+  "d": "EQ · Thu, Jan 7",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "San Diego event calendar",
+  "u": "/calendar.html",
+  "d": "Listings for the dates below. Select a time to check availability, tickets and changes at the source. Updated Dec 30, 2026 at 3:46 PM PT.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "San Diego weekend planner",
+  "u": "/weekend.html",
+  "d": "Jan 1 – Jan 3, 2027 · PT. Confirm the schedule with the source before you go.",
+  "c": "guide",
+  "daily": true
+ },
+ {
+  "t": "Living in San Diego",
+  "u": "/local.html",
+  "d": "New in town or looking for a change of routine? Start with the local guides or see what writers around town are covering.",
+  "c": "guide",
+  "daily": true
+ }
 ]
