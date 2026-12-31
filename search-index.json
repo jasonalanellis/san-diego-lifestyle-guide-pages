@@ -492,6 +492,24 @@
   "c": "venue"
  },
  {
+  "t": "Local picks",
+  "u": "/best/",
+  "d": "Browse plans by neighborhood",
+  "c": "guide"
+ },
+ {
+  "t": "Local vendor directory",
+  "u": "/vendors/",
+  "d": "Find a local business",
+  "c": "guide"
+ },
+ {
+  "t": "List your business",
+  "u": "/add-listing/",
+  "d": "Submit a vendor for editorial review",
+  "c": "guide"
+ },
+ {
   "t": "Little Italy · Food",
   "u": "/districts.html#area1",
   "d": "West Date Street · Piazza della Famiglia",
@@ -4755,48 +4773,6 @@
   "daily": true
  },
  {
-  "t": "The McCharmlys and Thee Heart Tones",
-  "u": "/calendar.html",
-  "d": "Soda Bar · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "The Rightovers and Magical Animals",
-  "u": "/calendar.html",
-  "d": "Casbah · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Open Mic Night",
-  "u": "/calendar.html",
-  "d": "Pour House · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Open Mic & Jam",
-  "u": "/calendar.html",
-  "d": "North Bar Sports and Spirits · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Gilbert Castellanos Jazz Jam",
-  "u": "/calendar.html",
-  "d": "Panama 66 · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Sinners at Rooftop Cinema Club",
-  "u": "/calendar.html",
-  "d": "Porto Vista Hotel & Suites · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
   "t": "Noon Year's Eve",
   "u": "/calendar.html",
   "d": "San Diego Children's Discovery Museum · Thu, Dec 31",
@@ -5150,6 +5126,13 @@
   "t": "The Floozies",
   "u": "/calendar.html",
   "d": "Belly Up Tavern · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "The McCharmlys and Thee Heart Tones",
+  "u": "/calendar.html",
+  "d": "Soda Bar · Thu, Dec 31",
   "c": "events",
   "daily": true
  },
@@ -6141,6 +6124,13 @@
   "daily": true
  },
  {
+  "t": "Open Mic Night",
+  "u": "/calendar.html",
+  "d": "Til-Two Club · Tue, Jan 5",
+  "c": "events",
+  "daily": true
+ },
+ {
   "t": "Gaslamp Comedy Open Mic & Happy Hour",
   "u": "/calendar.html",
   "d": "American Comedy Company · Tue, Jan 5",
@@ -6267,6 +6257,20 @@
   "daily": true
  },
  {
+  "t": "Open Mic & Jam",
+  "u": "/calendar.html",
+  "d": "North Bar Sports and Spirits · Wed, Jan 6",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Gilbert Castellanos Jazz Jam",
+  "u": "/calendar.html",
+  "d": "Panama 66 · Wed, Jan 6",
+  "c": "events",
+  "daily": true
+ },
+ {
   "t": "Wyatt Earp Exhibit",
   "u": "/calendar.html",
   "d": "Gaslamp Museum at the Davis-Horton House · Thu, Jan 7",
@@ -6379,9 +6383,219 @@
   "daily": true
  },
  {
+  "t": "Villa-Lobos Festival Concert: Sarabandes & Spanish Masks",
+  "u": "/calendar.html",
+  "d": "Coronado Library · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Ocean Connectors Tidepool Exploration",
+  "u": "/calendar.html",
+  "d": "Robert Paine Scripps Seaside Forum Service Building · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Orion Song",
+  "u": "/calendar.html",
+  "d": "Duke’s La Jolla · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Fercho",
+  "u": "/calendar.html",
+  "d": "Marzul · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Dream Lab",
+  "u": "/calendar.html",
+  "d": "Daydreamers Landing · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Pechanga Pow Wow",
+  "u": "/calendar.html",
+  "d": "Pechanga Resort & Casino · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Shea Givens",
+  "u": "/calendar.html",
+  "d": "Gaylord Pacific · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Winter Festival",
+  "u": "/calendar.html",
+  "d": "Poway Community Park and Auditorium · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Ben Benavente",
+  "u": "/calendar.html",
+  "d": "Sheraton San Diego Hotel and Marina · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Nathan Welden",
+  "u": "/calendar.html",
+  "d": "Estancia La Jolla Hotel and Spa · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Lovely Sunset: Paint Night Out",
+  "u": "/calendar.html",
+  "d": "Fallbrook School of the Arts · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Metal Art Showcase: Matthew Blessinger, Opening Reception",
+  "u": "/calendar.html",
+  "d": "Muramid Art and Cultural Center · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "The Celtic Year: Music, Poetry & Folklore from the Emerald Isle",
+  "u": "/calendar.html",
+  "d": "Balboa Park Hall of Nations · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "POTUS, or Behind Every Great Dumbass are 7 Women Trying to Keep Him Alive",
+  "u": "/calendar.html",
+  "d": "Trinity Theatre Company · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Nurse John",
+  "u": "/calendar.html",
+  "d": "San Diego Civic Theatre · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Holes",
+  "u": "/calendar.html",
+  "d": "Casa del Prado Theatre · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Free Comedy Night",
+  "u": "/calendar.html",
+  "d": "Duck Foot Brewing Company · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Radio 47",
+  "u": "/calendar.html",
+  "d": "Mockingbird Improv · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "San Diego Clippers vs. Salt Lake City Stars",
+  "u": "/calendar.html",
+  "d": "Frontwave Arena · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Trouble Man: Marvin Gaye Tribute",
+  "u": "/calendar.html",
+  "d": "Music Box · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Emanuel Ax",
+  "u": "/calendar.html",
+  "d": "Baker-Baum Concert Hall · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "The English Beat",
+  "u": "/calendar.html",
+  "d": "Belly Up Tavern · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "In The En: Linkin Park Experience",
+  "u": "/calendar.html",
+  "d": "House of Blues · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Sun Burnette",
+  "u": "/calendar.html",
+  "d": "Soda Bar · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "David Bowie Birthday Bash",
+  "u": "/calendar.html",
+  "d": "Casbah · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Tyler Grant",
+  "u": "/calendar.html",
+  "d": "Templar's Hall at Old Poway Park · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Live Stand-Up Comedy",
+  "u": "/calendar.html",
+  "d": "Mas Fina Cantina · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "The Masterplan",
+  "u": "/calendar.html",
+  "d": "McGuffie's Live · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Telenovela Imprpov",
+  "u": "/calendar.html",
+  "d": "Mockingbird Improv · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Laughs in Translation",
+  "u": "/calendar.html",
+  "d": "National Lampoon: The Yellow Door · Fri, Jan 8",
+  "c": "events",
+  "daily": true
+ },
+ {
   "t": "San Diego event calendar",
   "u": "/calendar.html",
-  "d": "Listings for the dates below. Select a time to check availability, tickets and changes at the source. Updated Dec 30, 2026 at 7:03 PM PT.",
+  "d": "Listings for the dates below. Select a time to check availability, tickets and changes at the source. Updated Dec 31, 2026 at 4:10 AM PT.",
   "c": "guide",
   "daily": true
  },
@@ -6398,23 +6612,5 @@
   "d": "New in town or looking for a change of routine? Start with the local guides or see what writers around town are covering.",
   "c": "guide",
   "daily": true
- },
- {
-  "t": "Local picks",
-  "u": "/best/",
-  "d": "Browse plans by neighborhood",
-  "c": "guide"
- },
- {
-  "t": "Local vendor directory",
-  "u": "/vendors/",
-  "d": "Find a local business",
-  "c": "guide"
- },
- {
-  "t": "List your business",
-  "u": "/add-listing/",
-  "d": "Submit a vendor for editorial review",
-  "c": "guide"
  }
 ]
