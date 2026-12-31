@@ -4755,160 +4755,6 @@
   "daily": true
  },
  {
-  "t": "50 First Dates at Rooftop Cinema Club",
-  "u": "/calendar.html",
-  "d": "Porto Vista Hotel & Suites · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Ocean Beach Farmers' Market",
-  "u": "/calendar.html",
-  "d": "Ocean Beach Farmers Market · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Tinsel & Martinis Pop Up Bar",
-  "u": "/calendar.html",
-  "d": "Hilton San Diego Gaslamp Quarter · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Wednesday Night Backgammon Tournament",
-  "u": "/calendar.html",
-  "d": "Embassy Suites · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "David Shyde",
-  "u": "/calendar.html",
-  "d": "L'Auberge Del Mar · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Winter Wonderland",
-  "u": "/calendar.html",
-  "d": "Fairmont Grand Del Mar · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Dave Schulz",
-  "u": "/calendar.html",
-  "d": "Galpão Gaucho Brazilian Steakhouse · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Richard Galiguis",
-  "u": "/calendar.html",
-  "d": "Estancia La Jolla Hotel and Spa · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Free Downtown Drone Light Show Celebrating Over 250 Years of Immigrants",
-  "u": "/calendar.html",
-  "d": "Embarcadero Marina Park North · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Celeste Barbier",
-  "u": "/calendar.html",
-  "d": "Nick & G’s · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Knockaround Sunglasses Run Club",
-  "u": "/calendar.html",
-  "d": "Stone Brewing Liberty Station · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "VXN Dance Fitness",
-  "u": "/calendar.html",
-  "d": "Play Studios · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Le Petit Chef",
-  "u": "/calendar.html",
-  "d": "Hilton San Diego Gaslamp Quarter · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Trivia Night",
-  "u": "/calendar.html",
-  "d": "Kairoa Brewing Company · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Belly Dance Fundamentals: Level 1",
-  "u": "/calendar.html",
-  "d": "Dorothea Laub Dance Place Studio · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Love & Basketball at Rooftop Cinema Club",
-  "u": "/calendar.html",
-  "d": "Porto Vista Hotel & Suites · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "San Diego Gulls Home Game",
-  "u": "/calendar.html",
-  "d": "Pechanga Arena San Diego · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Steel Pulse",
-  "u": "/calendar.html",
-  "d": "Belly Up Tavern · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Signal",
-  "u": "/calendar.html",
-  "d": "Mix · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Elf The Musical",
-  "u": "/calendar.html",
-  "d": "San Diego Civic Theatre · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Gilbert Castellanos: Young Lions",
-  "u": "/calendar.html",
-  "d": "Panama 66 · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
-  "t": "Jazz Jam",
-  "u": "/calendar.html",
-  "d": "Jazzy Wishbone · Wed, Dec 30",
-  "c": "events",
-  "daily": true
- },
- {
   "t": "The McCharmlys and Thee Heart Tones",
   "u": "/calendar.html",
   "d": "Soda Bar · Wed, Dec 30",
@@ -5112,6 +4958,13 @@
   "daily": true
  },
  {
+  "t": "Tinsel & Martinis Pop Up Bar",
+  "u": "/calendar.html",
+  "d": "Hilton San Diego Gaslamp Quarter · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
   "t": "Après Beach Club: Firepit Cabana",
   "u": "/calendar.html",
   "d": "Mission Bay Resort · Thu, Dec 31",
@@ -5168,6 +5021,13 @@
   "daily": true
  },
  {
+  "t": "Elf The Musical",
+  "u": "/calendar.html",
+  "d": "San Diego Civic Theatre · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
   "t": "New Year’s Eve",
   "u": "/calendar.html",
   "d": "Amaya · Thu, Dec 31",
@@ -5185,6 +5045,13 @@
   "t": "Open Mic",
   "u": "/calendar.html",
   "d": "Aztec Brewing Company · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Winter Wonderland",
+  "u": "/calendar.html",
+  "d": "Fairmont Grand Del Mar · Thu, Dec 31",
   "c": "events",
   "daily": true
  },
@@ -5220,6 +5087,20 @@
   "t": "Cornhole Tournament",
   "u": "/calendar.html",
   "d": "BNS Brewing & Distilling · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Trivia Night",
+  "u": "/calendar.html",
+  "d": "Helix Brewing Co. · Thu, Dec 31",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Le Petit Chef",
+  "u": "/calendar.html",
+  "d": "Hilton San Diego Gaslamp Quarter · Thu, Dec 31",
   "c": "events",
   "daily": true
  },
@@ -5756,9 +5637,23 @@
   "daily": true
  },
  {
+  "t": "David Shyde",
+  "u": "/calendar.html",
+  "d": "Gaylord Pacific · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
   "t": "Clay Colton",
   "u": "/calendar.html",
   "d": "Rancho Valencia · Sat, Jan 2",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "San Diego Gulls Home Game",
+  "u": "/calendar.html",
+  "d": "Pechanga Arena San Diego · Sat, Jan 2",
   "c": "events",
   "daily": true
  },
@@ -6274,9 +6169,30 @@
   "daily": true
  },
  {
+  "t": "Alzheimer's San Diego: Safety at Home",
+  "u": "/calendar.html",
+  "d": "Malcolm X Library · Wed, Jan 6",
+  "c": "events",
+  "daily": true
+ },
+ {
   "t": "Serra Mesa Farmers Market",
   "u": "/calendar.html",
   "d": "3333 Sandrock Road, Serra Mesa · Wed, Jan 6",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Ocean Beach Farmers' Market",
+  "u": "/calendar.html",
+  "d": "Ocean Beach Farmers Market · Wed, Jan 6",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Wednesday Night Backgammon Tournament",
+  "u": "/calendar.html",
+  "d": "Embassy Suites · Wed, Jan 6",
   "c": "events",
   "daily": true
  },
@@ -6288,9 +6204,37 @@
   "daily": true
  },
  {
+  "t": "VXN Dance Fitness",
+  "u": "/calendar.html",
+  "d": "Play Studios · Wed, Jan 6",
+  "c": "events",
+  "daily": true
+ },
+ {
   "t": "San Diego FolkFest",
   "u": "/calendar.html",
   "d": "Belly Up Tavern · Wed, Jan 6",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Belly Dance Fundamentals: Level 1",
+  "u": "/calendar.html",
+  "d": "Dorothea Laub Dance Place Studio · Wed, Jan 6",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Gilbert Castellanos: Young Lions",
+  "u": "/calendar.html",
+  "d": "Panama 66 · Wed, Jan 6",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Jazz Jam",
+  "u": "/calendar.html",
+  "d": "Jazzy Wishbone · Wed, Jan 6",
   "c": "events",
   "daily": true
  },
@@ -6326,6 +6270,13 @@
   "t": "Wyatt Earp Exhibit",
   "u": "/calendar.html",
   "d": "Gaslamp Museum at the Davis-Horton House · Thu, Jan 7",
+  "c": "events",
+  "daily": true
+ },
+ {
+  "t": "Alzheimer's San Diego: Reconociendo la pérdida de memoria",
+  "u": "/calendar.html",
+  "d": "One Safe Place South · Thu, Jan 7",
   "c": "events",
   "daily": true
  },
@@ -6430,7 +6381,7 @@
  {
   "t": "San Diego event calendar",
   "u": "/calendar.html",
-  "d": "Listings for the dates below. Select a time to check availability, tickets and changes at the source. Updated Dec 30, 2026 at 3:52 PM PT.",
+  "d": "Listings for the dates below. Select a time to check availability, tickets and changes at the source. Updated Dec 30, 2026 at 7:03 PM PT.",
   "c": "guide",
   "daily": true
  },
